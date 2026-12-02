@@ -18,7 +18,7 @@ Shell state may not carry between calls, so set this in each one that uses it. T
 If anyone may be in danger, say **call 911** and stop there. Otherwise give the route before any research, because an inspector can only measure what's still going on. Read `references/reporting-routes.md` for the numbers, and quote them from there, not from memory.
 
 - **Any hour:** the parish Emergency Operations Center (EOC), (985) 783-5050, is staffed 24/7 and takes odor reports.
-- **Weekdays 8:00-4:30:** also LDEQ's Single Point of Contact, 225-219-3640 or 888-763-5424. The caller can stay anonymous. It's closed nights and weekends, so don't send anyone to that line then. The online form takes a report at any hour. Expect days for a reply and weeks to months for the file to post, as described in the reference.
+- **Weekdays 8:00-4:30:** also LDEQ's Single Point of Contact, 225-219-3640 or 888-763-5424. The caller can stay anonymous. It's closed nights and weekends, so don't send anyone to that line then. The online form takes a report at any hour. Expect days for a reply and weeks to months for the file to post.
 - **Hazmat emergency:** State Police Hazmat Hotline. **Federal record of a release:** National Response Center.
 
 This skill doesn't call or submit anything. The person makes the report.
@@ -44,6 +44,8 @@ python3 "$FAC" roster --md <file>                         # rebuild the roster, 
 
 ## 3. Draft the report
 
+**With bayou, use `bayou:incident-log` instead of the steps below.** It logs the entry, strips GPS from shared photos, attaches wind, monitor and fire data, and drafts the complaint for each body with jurisdiction from the statewide routing reference. Give it this skill's parish numbers (section 1) and the nearby sites from section 2. The steps below are the without-bayou draft.
+
 Write `report-<yyyy-mm-dd>-<place>.md` in the user's project folder. If the working directory is this plugin, ask where to write it instead. Reports never go in the plugin. Start the file with **DRAFT ONLY. NOT SENT.**
 
 Follow the order of LDEQ's form, which also works as a phone script:
@@ -62,7 +64,7 @@ Keep it to observations. Don't write "violation", "illegal", or that a chemical 
 
 ## 4. After the event
 
-Add these to the draft as next steps, and run them only if asked. Files can take weeks to months to post, so a search that finds nothing soon after an event doesn't show that nothing was filed. To find a complaint's own file, follow "Finding the file" in the reference; EDMS can't search by tracking number.
+Add these to the draft as next steps, and run them only if asked. Files can take weeks to months to post, so a search that finds nothing soon after an event doesn't show that nothing was filed. To find a complaint's own file, use `bayou:incident-log followup --incident T-NNNNNN`; without bayou, follow "Numbers" in the reference, since EDMS can't search by tracking number.
 
 | What | With bayou | Without bayou |
 |---|---|---|

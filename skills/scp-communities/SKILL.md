@@ -70,7 +70,7 @@ Raw counts aren't rates. Communities differ in size and in how much land is open
 ## 6. What isn't covered
 
 - Child care centers, parks, churches and private schools beyond NCES's list.
-- Health outcomes. These are statewide sources, so leave them to the bayou plugin.
+- Health outcomes. These are statewide sources and live in the bayou plugin: `bayou:community-health-baseline` (cancer incidence and CDC PLACES by tract, using the tracts in §3) and `bayou:health-damages` (the dollar cost of a project's emissions). Without bayou, say health wasn't checked.
 - History of a place, unless a public source is cited for it.
 - Point-level environmental indices: `bayou:ejscreen-report` profiles a point. Without bayou, say that the check wasn't run and name the CDC Environmental Justice Index as the source to read.
 

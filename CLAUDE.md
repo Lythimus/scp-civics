@@ -12,6 +12,13 @@ Every commit is public from the moment it is pushed, and history is hard to take
 
 Run `scripts/check-public.sh` before committing. The `pre-commit` hook runs it if installed with `scripts/install-hooks.sh`. After changing a skill, also run `claude plugin validate .claude-plugin/plugin.json`: a frontmatter parse error otherwise only shows up as a skill silently losing its metadata. Warnings about `CLAUDE.md` and `CLAUDE.local.md` at the root are expected.
 
+## Version
+
+Every commit that changes what the plugin ships (skills, references, scripts, the manifest) bumps the minor version in `.claude-plugin/plugin.json` and resets the patch to 0 (0.1.0 → 0.2.0). Claude Code runs an installed plugin from a copy under `~/.claude/plugins/cache/<marketplace>/<plugin>/<version>/` and can skip an update when the version is unchanged, so without a bump users keep running the old copy.
+
+- Bump once per commit. If the working-tree version is already ahead of `git show HEAD:.claude-plugin/plugin.json`, it has been bumped for this commit; leave it.
+- The version lives only in `plugin.json`, which overrides any `version` in a marketplace entry.
+
 ## Conventions
 
 - Skills live in `skills/<name>/SKILL.md`, with helpers in `scripts/` and `references/`. Refer to helpers through `${CLAUDE_PLUGIN_ROOT}/skills/<name>/...`.

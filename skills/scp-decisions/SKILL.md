@@ -44,6 +44,7 @@ Ask the user which period matters. Members, districts and the code itself have c
 - **Planning Commission cases that never reached the Council** aren't Council matters, so they aren't here. They are in the Commission's agendas and minutes. `scp-civics:scp-watch` (`calendar --body Planning --term ...`) reads agenda lines for last month through next month. Older Commission agendas and minutes from January 2025 on are on Legistar's meeting pages (`scp-civics:scp-meeting-record`, `documents --event <id>`); earlier ones are a records request.
 - **Zoning Board of Adjustment variances** are decided by the board, not the Council, and its results are on the parish's board page.
 - **Why** a member voted as they did is in the minutes and the recording (`scp-civics:scp-meeting-record`), not the vote.
+- **Money and conflicts.** A member's campaign contributions and Ethics Board financial disclosures, checked against an applicant, are statewide records: `bayou:la-power-map` (contributions, and the `pfd` conflict screen). Without bayou, the Ethics Board's search pages, and say no screen was run. Set any finding beside the votes; neither proves why a member voted.
 - **The API's vote record** can be incomplete for a meeting the clerk hasn't finished. If a decided row shows no member votes, say "no member votes in the API", not "voice vote" or "unanimous".
 
 ## 4. Report

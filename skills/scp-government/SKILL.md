@@ -78,6 +78,7 @@ python3 "$GOV" district --point 29.9634,-90.4070
 - **Split precincts.** Many precincts are split between school board districts, shown as "1 | 2". Say the precinct can't settle it and the Registrar can.
 - **Layer vintage.** The precinct layer is the parish's 2023 copy. As of 2026-11-17, the council layer's District 1 polygon was edited in March 2026, after Ord. 26-2-3 changed Districts 1 and 7, but District 7 carries no edit date. If an address is near that line, check the ordinance. The script prints both and flags any disagreement between the two layers.
 - **Authority.** The Registrar of Voters and the Secretary of State's voter portal decide a voter's districts.
+- **State legislators.** For the House and Senate members' committees, votes and the bills they carry, use `bayou:la-legislature` (`member`, `bills`). Without bayou, use legis.la.gov.
 - **Exit codes:** 1 means no confident match or a point outside the parish; 2 means the parish GIS couldn't be reached.
 
 ## 5. Which bodies meet

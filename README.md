@@ -52,6 +52,9 @@ This plugin works alone. [Bayou Blockade](https://github.com/Lythimus/bayou-bloc
 | `eclerks-land-index` | Acts of conveyance and notices of lease for an incentive trace | Use the Clerk of Court's eClerks; you buy any pass |
 | `hearing-prep --debrief` | Comparing a meeting transcript with prepared questions | `scp-meeting-record` writes its own record |
 | `ldeq-permit-status`, `ldeq-edms-search`, `epa-echo-search`, `epa-rmp-lookup`, `wind-history` and others | A facility's permits, files, compliance, filings and the wind at the time | `scp-facilities` links each agency's own site, and NWS observations for the wind |
+| `incident-log` | Logging an odor, flare or release and drafting the complaint for each agency, from the statewide routing reference | `scp-facilities` gives the parish call table and a short draft |
+| `campaign-watch` | Watching state, federal and financing sources (LDEQ, ITEP, bonds, LED, OCM) alongside `scp-watch` | Those sources aren't watched |
+| `la-power-map`, `la-legislature`, `community-health-baseline`, `health-damages` | Officials' money and conflicts, state legislators, tract health | Named in each skill; the check is reported as not run |
 | `la-coastal-use-permits`, `fema-flood`, `document-ocr` and others | Coastal permits, flood zones, scanned documents | The skill names the source, and says the check was not run |
 
 ## Plan documents

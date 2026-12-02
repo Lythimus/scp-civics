@@ -172,6 +172,7 @@ Use other skills for what the plan does not hold. Do not restate their methods h
 | Parcel, owner of record and zoning district of the site or of a plan improvement's land (rezoning questions) | `bayou:parish-assessor-gis` |
 | When the project's rezoning, servitude revocation or drainage contract comes before P&Z or the council, and the ordinance's history and hearing date (`agendas.py track st-charles "<applicant or case>"`) | `bayou:parish-council-agendas` |
 | The project's own drainage study or permit application | `bayou:document-ocr` then `bayou:permit-analysis` |
+| Whether the project's fill would raise peak water levels on neighboring land, when a HEC-RAS 2D model of the basin is in hand (the detailed report's model or the applicant's, by records request) | `bayou-lab:hecras-fill-scenario` (bayou-lab plugin, if installed; needs Windows and an installed HEC-RAS). Without it, request the applicant's drainage impact study (step 6) and test its design storm against the plan in step 4 |
 
 The Local Coastal Program is not part of the drainage plan. Its converted text is in
 `scp-civics:scp-coastal-zone`; cite it from there.

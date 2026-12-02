@@ -90,7 +90,7 @@ PILOT and ITEP can apply to different property of one company, so check for both
 
 - **State record:** `bayou:itep-lookup` (`fastlane.py search <name> --parish "St. Charles"`, then `compare`). Without bayou, use LED's [FastLane public reports](https://fastlaneng.louisianaeconomicdevelopment.com/public/reports).
 - **Council:** `python3 "$IN" council --term "Industrial Tax Exemption"` shows the Council's ITEP resolutions and project IDs.
-- **Local ITEP Committee:** see its roster in the `scp-civics:scp-meeting-record` officials file. Its meetings and how to find its decisions weren't probed, so say what you looked at.
+- **Local ITEP Committee:** its decisions are a statewide record. `bayou:itep-lookup` reads them from Board of Commerce and Industry agenda rows (the LIC decision, or "deemed accepted") and FastLane's external review, and holds the committee's rules. Its St. Charles roster is in the `scp-civics:scp-meeting-record` officials file. Without bayou, read the BCI agendas on LED's site and say what you looked at.
 - **Other agreements:** also search the company's name for cooperative endeavor or other direct agreements with taxing bodies, such as the foreign trade subzone agreement in Ord. 23-6-3, which lists the bodies that signed it.
 - **What the parish itself put in:** grants, state capital outlay, roads built toward the site and economic development districts are in `scp-civics:scp-economic-development`.
 
