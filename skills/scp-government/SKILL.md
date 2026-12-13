@@ -1,6 +1,6 @@
 ---
 name: scp-government
-description: How St. Charles Parish, Louisiana government is organized and how a resident takes part. Who decides what under the Home Rule Charter (Council, Parish President, departments, committees, appointed boards) and which offices and districts the Council doesn't control (School Board, Sheriff, Assessor, Clerk, DA, Coroner, levee districts, Port of South Louisiana); how an ordinance moves from introduction to veto; Council, Commission and board speaking rules, including the written request a week ahead to address the Council; getting an item on an agenda; board appointments; initiative, Charter amendment and recall petitions; which council district, school board district, precinct and polling place an address is in; and an Open Meetings Law timing check for one meeting. Also the plugin's front door, which routes a plain question to the right skill. For one land-use case, records requests, budgets or votes, it hands off to that skill.
+description: How St. Charles Parish, Louisiana government is organized and how a resident takes part. Who decides what under the Home Rule Charter (Council, Parish President, departments, committees, appointed boards) and which offices and districts the Council doesn't control (School Board, Sheriff, Assessor, Clerk, DA, Coroner, levee districts, Port of South Louisiana); how an ordinance moves from introduction to veto; Council, Commission and board speaking rules, including the written request a week ahead to address the Council; getting an item on an agenda; board appointments; initiative, Charter amendment and recall petitions; which council district, school board district, precinct and polling place an address is in; an Open Meetings Law timing check for one meeting; and an index of the plans the parish has adopted (Hazard Mitigation, parks, corridor, bicycle, SHIELD, floodplain), with each adopting ordinance or resolution. Also the plugin's front door, which routes a plain question to the right skill. For one land-use case, records requests, budgets or votes, it hands off to that skill.
 argument-hint: "<question about parish government, an address, a body, or a meeting>"
 allowed-tools: Bash, Read, Grep, Glob, Skill, WebFetch
 ---
@@ -27,12 +27,18 @@ Answer here only questions about structure and participation. Hand everything el
 | What was said or voted at one meeting, the recording | `scp-civics:scp-meeting-record` |
 | What the code or Charter says | `scp-civics:scp-ordinances` |
 | Budgets, capital projects, millages, audits | `scp-civics:scp-budget` |
+| Who got a contract, bid openings, change orders, Public Bid Law, and approval by the parish, Sheriff or School Board | `scp-civics:scp-budget` (§7) |
+| What industry pays, principal taxpayers, exempt industrial value, every taxing body's millage | `scp-civics:scp-budget` (§8) |
 | PILOTs, IDB leases, bonds, ITEP | `scp-civics:scp-incentives` |
 | What the parish applied for, received or promised for a site: grants, state capital outlay, federal awards, economic development districts, the Economic Development Council | `scp-civics:scp-economic-development` |
 | Plants at an address, reporting a release | `scp-civics:scp-facilities` |
 | Who lives in a community, how communities compare, who lives near industry, where industrial rezonings have landed | `scp-civics:scp-communities` |
 | Coastal use permits, the Coastal Zone Advisory Committee, the Local Coastal Program, exemptions and coastal appeal deadlines | `scp-civics:scp-coastal-zone` |
 | Drainage plan, Comprehensive Plan | `scp-civics:scp-master-drainage-plan`, `scp-civics:scp-comprehensive-plan` |
+| Which plans the parish has adopted (hazard mitigation, parks, corridor, bicycle, SHIELD, floodplain), by what act, and where each is posted | `$REF/plans.md`, answered here |
+| What the Hazard Mitigation Plan says or commits the parish to (hazard ratings, repetitive-loss counts, mitigation actions and their status, its annual review) | `scp-civics:scp-comprehensive-plan` (`hmp.py`) |
+| What the Emergency Operations Plan says: industry's duties in a release, classification levels, who orders an evacuation, sirens, pick-up points, reception centers, planning zones, the hurricane timeline | `scp-civics:scp-comprehensive-plan` (`eop.py`) |
+| Emergency plans, evacuation, shelters, the Waterford 3 zone, sirens, the LEPC | `scp-civics:scp-facilities` (§5) |
 | Documents from any parish body | `scp-civics:scp-prr` |
 | A custodian replied, produced records, denied, charged a fee or went silent | `scp-civics:scp-prr --after` |
 
@@ -60,7 +66,7 @@ Read `$REF/participation.md`. The facts residents most often get wrong:
   - On an item set for public hearing, including P&Z petitions: three minutes. The rules state no advance request.
   - On anything else, under "Persons to Address the Council": a written request stating the subject must reach the Council Secretary a week ahead (Charter VII.I). Since 2024-01-08 the subject must be germane to parish government, and the same subject is barred within eight weeks. Five minutes.
 - **Written comment** on a pending ordinance can be attached to it by the Council Secretary (Rule 33). Anything mailed or emailed to the Council Office becomes a public record (Rule 39).
-- **Only a member or the President can introduce an ordinance.** The resident's route is a sponsor, before the Rule 34 deadline (4 PM, sixth business day before the meeting).
+- **Only a member or the President can introduce an ordinance.** The resident's route is a sponsor, before the Rule 34 deadline (4 PM, sixth business day before the meeting). To draft a non-binding resolution for a sponsor to carry, with the letter asking them and a tracker of other parishes' resolutions, use `bayou:model-resolution`. Without bayou, ask the Council Secretary for a past resolution to use as the form.
 - **The Commission and ZBA** have their own rules: three minutes per item at the Commission; no stated limit at the ZBA. Commission comment deadlines are in `scp-civics:scp-land-use-process`.
 - **Initiative, Charter amendment and recall petitions** have fixed thresholds and clocks. Give the section and say it is a summary.
 

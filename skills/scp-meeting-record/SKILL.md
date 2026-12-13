@@ -50,7 +50,7 @@ python3 "$MR" audio --url VOD_URL --out <project folder>/audio/<name>.flac
 python3 "$MR" transcribe --audio <project folder>/audio/<name>.flac --dir <project folder>/transcripts
 ```
 
-`transcribe` needs `uv` and `ffmpeg`. It uses `mlx-whisper` on Apple Silicon and `openai-whisper` elsewhere. The default model, `whisper-large-v3`, is a download of about 3 GB if it isn't cached, so tell the user first. Pass a smaller one with `--model` if they prefer. `transcribe` leaves VTT, SRT, JSON and a `.timed.txt` file that the later steps read.
+`transcribe` needs `uv` and `ffmpeg`. It uses `mlx-whisper` on Apple Silicon and `openai-whisper` elsewhere. The default model, `whisper-large-v3`, is a download of about 3 GB if it isn't cached, so tell the user first. Pass a smaller one with `--model` if they prefer. `transcribe` leaves VTT, SRT, JSON and a `.timed.txt` file that the later steps read. Add `--words` to put word timestamps in the JSON, which `bayou:meeting-clips` needs to cut and caption clips.
 
 Without these tools, give the user the replay links and work from a transcript they supply. It needs `[hh:mm:ss] text` lines for steps 3 to 6.
 
@@ -124,3 +124,9 @@ Use these sections, in this order:
 This is research, not legal advice. Don't write that a vote or meeting was improper. Raise it as a question.
 
 `bayou:hearing-prep --debrief` can take the transcript and compare what was said with a prep file. Without bayou, this record stands alone. For a case's notice and procedure, use `scp-civics:scp-case-check`.
+
+## Clips from the recording
+
+The record's timed speaker index is what to choose short clips from. `bayou:meeting-clips` cuts, captions and renders them, and mutes residents' spoken names and addresses. It reads the camera crops for the Council Chambers from `references/venues.json` (`scp-chamber`: `wide` and `podium`). Copy that file into the campaign's clip folder. If a meeting is held elsewhere, or the chamber camera moves, add a venue there rather than in bayou.
+
+Without bayou, link the moment instead: give the Cablecast show number and the show time ("1:14:30"). Cablecast has no time parameter in its links. Never re-post a whole meeting, because every public speaker reads a home address.

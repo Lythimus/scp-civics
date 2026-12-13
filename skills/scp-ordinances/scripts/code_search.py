@@ -33,6 +33,8 @@ import urllib.request
 from pathlib import Path
 
 API = "https://webapi.legistar.com/v1/stcharlesgov"
+# Legistar's Akamai front end answers 403 to urllib's default User-Agent; a named client gets 200.
+UA = {"User-Agent": "scp-civics/0.1 (public records research)"}
 WEB = "https://stcharlesgov.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key="
 ATTACH = "https://stcharlesgov.legistar1.com/stcharlesgov/attachments/"
 MUNICODE = "https://library.municode.com/la/st._charles_parish/codes/code_of_ordinances"
@@ -617,7 +619,7 @@ def api(path, params=None):
         url += "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(url, timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return json.load(r)
         except Exception:  # transient gateway errors are common on this API
             if attempt == 2:

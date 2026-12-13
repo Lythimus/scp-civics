@@ -10,7 +10,7 @@ Every commit is public from the moment it is pushed, and history is hard to take
 - **Not allowed:** a requester's home address, phone or personal email, and their requests, request numbers, case files or strategy; private landowners' names outside verbatim government record titles; local machine paths; employer or network details.
 - A skill should say how something works in general. A specific case belongs in `.context/` or in the user's own project folder.
 
-Run `scripts/check-public.sh` before committing. The `pre-commit` hook runs it if installed with `scripts/install-hooks.sh`. After changing a skill, also run `claude plugin validate .claude-plugin/plugin.json`: a frontmatter parse error otherwise only shows up as a skill silently losing its metadata. Warnings about `CLAUDE.md` and `CLAUDE.local.md` at the root are expected.
+Run `scripts/check-public.sh` before committing. The `pre-commit` hook runs it if installed with `scripts/install-hooks.sh`. It checks the staged index; `--worktree` checks unstaged and untracked files too, for work not yet added. Every skill with a script has offline tests: `for d in skills/*/tests; do python3 -m unittest discover -s "$d"; done`. Fixtures are invented, never copied from records or the code's text. After changing a skill, also run `claude plugin validate .claude-plugin/plugin.json`: a frontmatter parse error otherwise only shows up as a skill silently losing its metadata. Warnings about `CLAUDE.md` and `CLAUDE.local.md` at the root are expected.
 
 ## Version
 

@@ -11,6 +11,9 @@ Usage:
   mdp_index.py build [--mdp DIR] [--out DIR]   write projects.csv and figures.csv
   mdp_index.py check [--mdp DIR]               sum project rows against printed subtotals/totals
   mdp_index.py find  [--mdp DIR] TERM...       where a street, canal or structure is named
+  mdp_index.py federal [--index DIR] [--class money|permit|revenue-sharing]
+                                               parish projects whose indexed text names federal
+                                               money, a federal permit or federal revenue sharing
 """
 import argparse
 import csv
@@ -49,7 +52,8 @@ def cells(line):
 def parse_doc(path):
     """Split one Markdown file into tables and figures, each tagged with its page."""
     doc = os.path.basename(path)[:-3]
-    lines = open(path, encoding="utf-8").read().split("\n")
+    with open(path, encoding="utf-8") as fh:
+        lines = fh.read().split("\n")
     head = " ".join(lines[:14]).lower()
     bank = "west" if "west bank" in head else "east" if "east bank" in head else ""
     page, tables, figures, pages = None, [], [], {}
@@ -325,10 +329,58 @@ def cmd_find(a):
     return 0 if hits else 1
 
 
+# Matched on the text already in the index; no program is mapped to an agency here. A Corps
+# permit is a federal decision (a handle for review), not federal money, so it is its own class.
+# GOMESA is federal offshore revenue shared with the state and parish; whether spending it makes
+# a project federal is not settled here, so it is kept apart from grant programs.
+FEDERAL_MARKERS = [
+    ("money", re.compile(r"\b(?:L?CDBG(?:-[A-Z]+)?|HUD(?:-LWI)?|HMGP|Hazard Mitigation Grant Program|FEMA|BRIC|"
+                         r"Flood Mitigation Assistance|EDA|RESTORE|[Ff]ederal(?:ly)? fund\w*)\b")),
+    ("permit", re.compile(r"\b(?:Corps(?: of Engineers)?|USACE|Section (?:404|408|10)|408/404|404/408)\b")),
+    ("revenue-sharing", re.compile(r"\bGOMESA\b")),
+]
+FEDERAL_FILES = ["status.csv", "parish_projects.csv", "parish_tracker_2026-10.csv",
+                 "parish_tracker_2026-07.csv", "budget_2027_proposed.csv"]
+
+
+def federal_hits(index_dir):
+    """(file, row label, class, marker, snippet) for every federal marker in the index CSVs."""
+    out = []
+    for fname in FEDERAL_FILES:
+        path = os.path.join(index_dir, fname)
+        if not os.path.exists(path):
+            continue
+        with open(path, newline="") as f:
+            for row in csv.DictReader(f):
+                label = " ".join(x for x in (row.get("project_no"), row.get("project_id"),
+                                             row.get("name") or row.get("project") or row.get("line")) if x)
+                text = " | ".join(f"{k}: {v}" for k, v in row.items() if v and k not in ("links", "award_link"))
+                seen = set()
+                for cls, pat in FEDERAL_MARKERS:
+                    for m in pat.finditer(text):
+                        key = (cls, m.group(0))
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        s0 = max(0, m.start() - 90)
+                        out.append((fname, label, cls, m.group(0), text[s0:m.end() + 90].replace("\n", " ")))
+    return out
+
+
+def cmd_federal(a):
+    hits = [h for h in federal_hits(a.index) if not a.cls or h[2] == a.cls]
+    for fname, label, cls, marker, snip in hits:
+        print(f"{cls:15s} {marker:12s} {fname}  {label}\n                ...{snip}...")
+    print(f"{len(hits)} hits. money = a named federal program or agency in the row's own text; "
+          "permit = a Corps decision (a federal handle, not money); revenue-sharing = GOMESA. "
+          "A row with no marker is not shown to be free of federal money.")
+    return 0 if hits else 1
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
-    for name, fn in (("build", cmd_build), ("check", cmd_check), ("find", cmd_find)):
+    for name, fn in (("build", cmd_build), ("check", cmd_check), ("find", cmd_find), ("federal", cmd_federal)):
         s = sub.add_parser(name)
         s.add_argument("--mdp", default=DEFAULT_MDP)
         s.set_defaults(fn=fn)
@@ -336,6 +388,9 @@ def main():
             s.add_argument("--out", default=DEFAULT_OUT)
         if name == "find":
             s.add_argument("terms", nargs="+")
+        if name == "federal":
+            s.add_argument("--index", default=DEFAULT_OUT)
+            s.add_argument("--class", dest="cls", choices=[c for c, _ in FEDERAL_MARKERS])
     a = p.parse_args()
     if not os.path.isdir(a.mdp):
         sys.exit(f"corpus not found at {a.mdp!r}: pass --mdp DIR")

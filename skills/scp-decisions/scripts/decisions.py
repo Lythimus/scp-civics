@@ -25,6 +25,8 @@ from pathlib import Path
 PLUGIN_ROOT = Path(__file__).resolve().parents[3]
 sys.dont_write_bytecode = True  # the plugin folder may be a read-only snapshot
 API = "https://webapi.legistar.com/v1/stcharlesgov"
+# Legistar's Akamai front end answers 403 to urllib's default User-Agent; a named client gets 200.
+UA = {"User-Agent": "scp-civics/0.1 (public records research)"}
 GATEWAY = "https://stcharlesgov.legistar.com/gateway.aspx?M=L&ID={id}"
 DEFAULT_CACHE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "scp-civics" / "decisions"
 PAGE = 1000  # the API caps $top at 1000
@@ -68,7 +70,7 @@ def get(path, params=None):
         url += "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote, safe="$'(),")
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(url, timeout=90) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
                 return json.load(r)
         except Exception:  # transient gateway errors are common on this API
             if attempt == 3:

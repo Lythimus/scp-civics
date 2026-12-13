@@ -71,6 +71,11 @@ def show(day):
 def deadlines(rule, hearing):
     latest = last_thursday_on_or_before(hearing - dt.timedelta(days=rule["lead"]))
     lines = [f"Latest first publication on a Thursday: {show(latest)} ({(hearing - latest).days} days ahead)"]
+    if rule["publications"] > 1:
+        weekly = [latest + dt.timedelta(weeks=i) for i in range(rule["publications"])]
+        spacing = " in separate weeks" if rule["separate_weeks"] else ""
+        lines.append(f"Publications required: at least {rule['publications']}{spacing}. "
+                     f"Starting at the latest date, one each Thursday: {', '.join(show(d) for d in weekly)}")
     if rule["sign"]:
         lines.append(f"Latest sign posting: {show(hearing - dt.timedelta(days=rule['sign']))}")
     if rule["mail"]:

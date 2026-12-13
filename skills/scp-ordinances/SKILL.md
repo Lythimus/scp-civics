@@ -1,6 +1,6 @@
 ---
 name: scp-ordinances
-description: Search the St. Charles Parish, Louisiana code of ordinances without driving a browser, including the Home Rule Charter, Appendix A (Zoning Ordinance of 1981) and Appendix C (Subdivision Regulations of 1981). Keyword and phrase search with page citations, reading a section by number, and a live Legistar check for ordinances enacted since the local copy was codified. Use for any question about what the parish code says, where a topic is regulated, or whether a section has been amended.
+description: Search the St. Charles Parish, Louisiana code of ordinances without driving a browser, including the Home Rule Charter, Appendix A (Zoning Ordinance of 1981) and Appendix C (Subdivision Regulations of 1981). Keyword and phrase search with page citations, reading a section by number, and a live Legistar check for ordinances enacted since the local copy was codified. Also holds dated notes on the parish rules a campaign meets for yard and political signs, door-to-door solicitation, and handbills and the "Do Not Toss" list. Use for any question about what the parish code says, where a topic is regulated, or whether a section has been amended, and before placing signs, canvassing or dropping flyers in the parish.
 argument-hint: "<topic, phrase, or section such as 2-2 or App. A XV>"
 allowed-tools: Bash, Read, Grep, Glob, Skill
 ---
@@ -10,6 +10,8 @@ allowed-tools: Bash, Read, Grep, Glob, Skill
 Municode blocks scripts, so this skill searches a local index built from a whole-code PDF the user saved, then asks Legistar what has been enacted since that PDF. For how to apply land-use rules, use `scp-civics:scp-land-use-process`.
 
 This is not legal advice.
+
+For signs, door-to-door visits and flyers, read `references/outreach-rules.md` first. It summarizes the sections, gives the checked vintage, and lists the questions to put to Planning & Zoning.
 
 ```bash
 CS="${CLAUDE_PLUGIN_ROOT}/skills/scp-ordinances/scripts/code_search.py"

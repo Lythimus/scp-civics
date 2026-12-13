@@ -96,7 +96,9 @@ PILOT and ITEP can apply to different property of one company, so check for both
 
 ## 8. Name the taxing bodies
 
-The audit says the parish collects PILOT payments and distributes them "in the same proportion as ad valorem tax would be distributed". So every body with a millage on the property is affected. Use the sheet for the year in question. As of 2026-11-03, the [assessor's page](https://stcharlesassessor.azurewebsites.net/app/clientpages/stcharles/about.html) posted sheets only through 2020. For later years, `scp-civics:scp-budget` `millage` reads the Council's dated schedule, which covers Council-levied millages only. Get the School Board, Sheriff, assessment and levee district rates from the assessor, and date what you use.
+The audit says the parish collects PILOT payments and distributes them "in the same proportion as ad valorem tax would be distributed". So every body with a millage on the property is affected. Use the sheet for the year in question. As of 2026-11-03, the [assessor's page](https://stcharlesassessor.azurewebsites.net/app/clientpages/stcharles/about.html) posted sheets only through 2020. For later years, `scp-civics:scp-budget` `millage` reads the Council's dated schedule, which covers Council-levied millages only. For every body's lines, School Board, Sheriff, assessment and levee districts included, `scp-budget` `ltc` reads the Tax Commission annual report's per-parish block, and the School Board ACFR's Table 7 gives ten years of them (`scp-budget` §8). For a property's exact rates, ask the assessor. Date what you use.
+
+The parish, Assessor and School Board audits each disclose taxes forgone under ITEP, PILOTs and IDB bonds (GASB 77), and their labels and scope disagree. `${CLAUDE_PLUGIN_ROOT}/skills/scp-budget/references/tax-base.md` lays them side by side.
 
 The 2020 sheet lists these parishwide. The grouping is by each line's name, so confirm who levies a millage before saying so:
 

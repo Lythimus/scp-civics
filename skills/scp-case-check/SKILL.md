@@ -77,7 +77,7 @@ The newspaper can't prove the sign or the certified mail. Mark both "not establi
 
 For each hearing still ahead, list these dates in order, with the rule behind each. If none is scheduled, say so, then run the dates for the next regular meeting of the body and label them as an assumption. If a notice's alternate date isn't on the calendar, mark that date not established and run its dates too.
 
-- Latest first publication, sign and mailing, from `$DAYS` with only `--rule` and `--hearing`.
+- Latest first publication, the publication count and its weeks, sign and mailing, from `$DAYS` with only `--rule` and `--hearing`.
 - Commission withdrawal: Wednesday noon before the meeting (XV.F.1). Council withdrawal: Thursday noon before the hearing (XV.F.2).
 - Written-comment deadline: "ask staff" unless the record states it. For the 12/3/2026 Commission meeting, staff gave the Friday 13 days ahead as the date for comments to go out with the agenda, and said later comments are handed out at the meeting and all go in the case file (see `scp-civics:scp-land-use-process`, "Before a Commission hearing"). Use that only as an estimate, and label it one.
 - Latest useful records request. R.S. 44:33(B) sets three days only to certify unavailability, not to produce, so send it now.

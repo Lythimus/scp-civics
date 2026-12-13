@@ -1,6 +1,6 @@
 ---
 name: scp-facilities
-description: St. Charles Parish, Louisiana industrial facilities and who to contact about an odor, flare, smoke, noise, spill or release. Holds a parish-wide roster joining LDEQ AI numbers to EPA registry IDs and RMP filings, finds what is registered near a point or at an address, routes a report by the hour and the situation (911, parish Emergency Operations Center, LDEQ, State Police, National Response Center), and drafts the report without sending it. Use for "what's that smell", "who do I call about the flare", "what plant is at this address", finding a parish facility's AI or EPA ID, or writing up a release.
+description: St. Charles Parish, Louisiana industrial facilities and who to contact about an odor, flare, smoke, noise, spill or release. Holds a parish-wide roster joining LDEQ AI numbers to EPA registry IDs and RMP filings, finds what is registered near a point or at an address, routes a report by the hour and the situation (911, parish Emergency Operations Center, LDEQ, State Police, National Response Center), and drafts the report without sending it. Also lists the sites the parish itself holds permits for (wastewater, water, storm sewer, pumps, debris sites), and covers preparedness, meaning the parish emergency operations and hazard mitigation plans, sirens, shelter-in-place and evacuation instructions, the Waterford 3 zone's sections and reception centers, special-needs registration and the LEPC. Use for "what's that smell", "who do I call about the flare", "what plant is at this address", finding a parish facility's AI or EPA ID, or writing up a release.
 argument-hint: "<what you saw or smelled, and where and when; or a company, address or ID>"
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill, AskUserQuestion
 ---
@@ -30,8 +30,11 @@ This skill doesn't call or submit anything. The person makes the report.
 ```bash
 python3 "$FAC" find "<name, address or ID>" --neighbors   # every LDEQ AI matching, and others at that address
 python3 "$FAC" near <lat> <lon> --km 5                    # industrial AIs by distance from a point
+python3 "$FAC" parish                                    # sites LDEQ files under a parish body's name, by kind
 python3 "$FAC" roster --md <file>                         # rebuild the roster, about 2 minutes
 ```
+
+**The parish is a permit holder too.** The roster leaves out parish-held sites by rule. `parish` lists them: wastewater plants and oxidation ponds, the two waterworks plants, two storm sewer (MS4) registrations that LDEQ files as "Destrehan City of" and "St Rose City of" (the parish has no cities, so they are probably the parish's, but the permittee isn't established: check the AI's permit status), pumping stations, debris sites, and the School Board's, Sheriff's and hospital's sites, marked as separate bodies. An AI is a registration. Take its number to the §4 permit and ECHO rows for what it holds and its compliance record, the same as for a plant.
 
 `find` and `near` read LDEQ live. If a source is down, the script says so; fall back on the roster and give its date. `find` and `near --all` search every AI type, and those rows can hold private people's names on complaint and dump-site records, so never copy such a name into a report or a public file.
 
@@ -73,10 +76,23 @@ Add these to the draft as next steps, and run them only if asked. Files can take
 | Compliance and enforcement | `bayou:epa-echo-search` | [ECHO](https://echo.epa.gov), using the roster's registry ID. A complex's record may cover several tenants |
 | Federal spill reports | `bayou:csb-nrc-hazmat` | [National Response Center](https://nrc.uscg.mil) data downloads |
 | Air monitors nearby | `bayou:public-air-monitors` | Say the check wasn't run |
+| Chemical inventory (Tier II), the LEPC's emergency plan and records | `bayou:la-public-records-request` (Tier II section) | Write the parish LEPC and the State Police Right-to-Know Unit; both must give Tier II information to any person (R.S. 30:2368(B)(1)) |
+| Schools, nursing homes and hospitals near the plant; screening worst-case distance from its RMP quantities | `bayou:epa-rmp-lookup` (`receptors`, `estimate`) | `scp-civics:scp-communities` lists schools and nursing homes by community; EPA/NOAA [RMP*Comp](https://cdxapps.epa.gov/olem-rmp-comp/) for a distance |
 | Facility's records from the parish | `scp-civics:scp-prr` | Same |
 | LDEQ's or another agency's records | `bayou:la-public-records-request` | Write the custodian under R.S. 44:1 et seq. ([legis.la.gov search by title and section](https://legis.la.gov/legis/LawSearch.aspx)); `scp-civics:scp-prr` has the method |
 
 For a project still being rezoned, permitted or given incentives, use `scp-civics:scp-case-check`, `scp-civics:scp-watch` or `scp-civics:scp-incentives`.
+
+## 5. Preparedness: plans, sirens, evacuation, shelter
+
+For "what's the plan if the plant has an emergency", "where do we evacuate to", "what do the sirens mean" or "who's on the LEPC", read `references/preparedness.md`. It holds:
+
+- the parish's All Hazards Emergency Operations Plan (2026 edition) and its annexes, whose Basic Plan and warning, evacuation, shelter, hazardous-materials, nuclear and hurricane annexes are converted in `scp-civics:scp-comprehensive-plan` (`eop.py`: sirens, pick-up points and reception centers by section, plant siren test times), and the 2025 Hazard Mitigation Plan (Res. 6848), also converted there, where `hmp.py` lists its mitigation actions (generators, elevations, safe rooms, drainage) by lead agency and status;
+- sirens and alerts, and the parish's own shelter-in-place and evacuation instructions;
+- the Waterford 3 ten-mile zone, with its St. Charles sections and reception centers from Entergy's pages;
+- special-needs registration, and the LEPC's meeting dates.
+
+Quote the parish's and Entergy's instructions with the page and date; don't write new protective-action advice. Routes and reception centers change, so send the person to the live page too. For a release history at a site, use the §4 federal spill row (`bayou:csb-nrc-hazmat`). For Tier II and the LEPC's plan, use the §4 Tier II row.
 
 ## Reporting back
 

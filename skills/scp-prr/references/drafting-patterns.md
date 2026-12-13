@@ -55,6 +55,18 @@ Most program applications have a Council resolution that names the program and p
 
 LED is a separate custodian for its copies. R.S. 44:22 lets it hold an active negotiation's records for a limited time on stated conditions, so name the program and site rather than the company. Read the current text at legis.la.gov before citing it.
 
+## Contract and procurement records
+
+Start from what Legistar already posts: `scp-civics:scp-budget` `contracts --project <number>` lists each matter's attachments, and `${CLAUDE_PLUGIN_ROOT}/skills/scp-budget/references/contracts.md` has the statutes. Ask only for what's missing. Record types worth naming, each for a project or bid number and a date range:
+
+- The bid file for [project or bid number]: advertisement, bids received, bid tabulation, recommendation, notice of intent to award, and any rejection or extension letters under R.S. 38:2214 and 38:2215
+- For purchases of $30,000 to $60,000, the purchase file with the three quotes, the confirmation of the accepted offer and the reasons any lower quote was rejected (R.S. 38:2212.1(A)(1)(b))
+- For each change order on [project], the change order with its itemized cost documentation (materials, equipment, labor, taxes, insurance, benefits, profit and overhead) under R.S. 38:2212(M)(5)(a)
+- The executed contract and payment bond as recorded (R.S. 38:2241), and the recorded acceptance of the work (R.S. 38:2241.1). The Clerk of Court holds the recorded copies, so a request to the parish asks for its file copies and the recording dates
+- For professional services: the selection record for [contract], such as the request for qualifications, the responses, any scoring or ranking, and the recommendation
+
+The Sheriff and the School Board are separate custodians for their own contracts. Read the current statute text before citing it.
+
 ## Model text
 
 Fill the brackets and adapt it. Check the citations against the current statute first.

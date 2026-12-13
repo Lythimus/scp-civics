@@ -28,6 +28,8 @@ import urllib.request
 from pathlib import Path
 
 API = "https://webapi.legistar.com/v1/stcharlesgov"
+# Legistar's Akamai front end answers 403 to urllib's default User-Agent; a named client gets 200.
+UA = {"User-Agent": "scp-civics/0.1 (public records research)"}
 # The gateway redirects to the public detail page; that page's own ID and GUID differ from the API's.
 WEB = "https://stcharlesgov.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key="
 PAGE = 1000  # the API caps $top at 1000
@@ -65,7 +67,7 @@ def get(path, params=None):
         url += "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(url, timeout=90) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
                 return json.load(r)
         except Exception as e:  # transient gateway errors are common on this API
             if attempt == 3:
@@ -184,6 +186,13 @@ def bare_no(project_no):
 NOT_JOINED_BY_NUMBER = {"Engineers Canal Crossing at CPKC Railroad"}
 
 
+def read_rows(path):
+    if not Path(path).exists():
+        return []
+    with open(path, newline="") as f:
+        return list(csv.DictReader(f))
+
+
 def parish_report(tracker_csv, prior_csv):
     """Parish capital report lines by bare project number, and the same lines by their July number.
 
@@ -192,8 +201,8 @@ def parish_report(tracker_csv, prior_csv):
     matters, which are filed under the old number.
     """
     by_no, by_old_no = {}, {}
-    current = list(csv.DictReader(open(tracker_csv))) if Path(tracker_csv).exists() else []
-    prior = list(csv.DictReader(open(prior_csv))) if Path(prior_csv).exists() else []
+    current = read_rows(tracker_csv)
+    prior = read_rows(prior_csv)
     continued = {r["july_project"] for r in current}
     old_no = {r["project"]: bare_no(r["project_no"]) for r in prior}
     for r in current:

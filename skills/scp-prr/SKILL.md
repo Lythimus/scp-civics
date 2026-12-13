@@ -44,7 +44,7 @@ A request for something posted online costs everyone time. Check first, and name
 - Agendas, minutes, ordinances, packet attachments: `bayou:parish-council-agendas` if available, otherwise https://stcharlesgov.legistar.com directly.
 - Code of ordinances: `scp-civics:scp-ordinances`.
 - Drainage plan documents: `scp-civics:scp-master-drainage-plan`.
-- Budgets, capital reports, millages and audits: `scp-civics:scp-budget`.
+- Budgets, capital reports, millages and audits: `scp-civics:scp-budget`. For contracts, `scp-budget` `contracts` lists what Legistar already posts for a project (bid tab, notice of intent, contract, change orders), so the request can ask only for what's missing.
 - The user's project folder, if they have one: look for requests already drafted or sent, and for what came back, so the draft doesn't repeat them.
 - Parish web pages: open them in the browser if a script gets a 403.
 

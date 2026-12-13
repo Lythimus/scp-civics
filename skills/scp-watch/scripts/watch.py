@@ -23,6 +23,8 @@ sys.path.insert(0, str(PLUGIN_ROOT / "skills" / "scp-land-use-process" / "script
 import hg_legals  # noqa: E402
 
 API = "https://webapi.legistar.com/v1/stcharlesgov/matters"
+# Legistar's Akamai front end answers 403 to urllib's default User-Agent; a named client gets 200.
+UA = {"User-Agent": "scp-civics/0.1 (public records research)"}
 # The API's MatterId isn't the ID LegislationDetail.aspx takes, so link through the gateway.
 DETAIL = "https://stcharlesgov.legistar.com/gateway.aspx?M=L&ID={id}"
 PAGE = 1000
@@ -182,7 +184,7 @@ def api(params):
     url = API + "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(url, timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return json.load(r)
         except Exception:  # transient gateway errors are common on this API
             if attempt == 2:
@@ -330,12 +332,12 @@ def business_items(items):
 def api_events(start, end):
     flt = f"EventDate ge datetime'{start}' and EventDate le datetime'{end}'"
     url = EVENTS + "?" + urllib.parse.urlencode({"$filter": flt}, quote_via=urllib.parse.quote)
-    with urllib.request.urlopen(url, timeout=90) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
         return json.load(r)
 
 
 def event_items(event_id):
-    with urllib.request.urlopen(f"{EVENTS}/{event_id}/eventitems", timeout=90) as r:
+    with urllib.request.urlopen(urllib.request.Request(f"{EVENTS}/{event_id}/eventitems", headers=UA), timeout=90) as r:
         return json.load(r)
 
 

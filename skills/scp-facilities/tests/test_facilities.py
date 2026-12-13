@@ -80,5 +80,33 @@ class Render(unittest.TestCase):
     def test_company_filter(self):
         self.assertFalse(fac.looks_like_company(ai("1", "Incident T123456", "")))
         self.assertFalse(fac.looks_like_company(ai("1", "T123456 - dump", "")))
+
+class Parish(unittest.TestCase):
+    def test_names_held_by_parish_bodies(self):
+        held = ["St Charles Parish Council - Killona STP", "St. Charles Parish Dept of Planning & Zoning",
+                "St Charles Council Department of Sewerage", "Destrehan City of - Municipal Storm Sewer System"]
+        for name in held:
+            self.assertTrue(fac.PARISH_NAME.search(name), name)
+
+    def test_contractors_and_companies_left_out(self):
+        for name in ["Barriere Construction Co LLC - St Charles Parish Railyard", "SCP Property LLC - WWTP",
+                     "Bucktown Contractor & Co Inc - St Charles Parish Hurricane Protection Levee"]:
+            self.assertFalse(fac.PARISH_NAME.search(name), name)
+
+    def test_kinds(self):
+        cases = {
+            "St Charles Parish Council - Luling Oxidation Pond": "wastewater",
+            "St Charles Parish Waterworks District #2 - West Bank Plant": "drinking water",
+            "St Rose City of - Municipal Storm Sewer System": "storm sewer (MS4)",
+            "St Charles Parish - Turtle Pond Pumping Station": "drainage and levees",
+            "St Charles Parish Government - US 90 Debris Site": "debris and waste sites",
+            "St Charles Parish School Board - Airline Hwy Debris Site": "separate body, not the Council",
+            "St Charles Parish Sheriff Complex": "separate body, not the Council",
+            "St Charles Parish Mosquito Control": "other",
+        }
+        for name, kind in cases.items():
+            self.assertEqual(fac.parish_kind(name), kind, name)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,3477 @@
+[
+ {
+  "id": "ES-1",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   113
+  ],
+  "comments": "HES completed in 2019.",
+  "description": "Coordinate with the Southeast Louisiana Hurricane Task Force to comprehensively evaluate the effectiveness of current evacuation and emergency response procedures. Drawing upon empirical evacuation data and assembled technical expertise, improve hurricane evacuation procedures.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "2",
+  "responsible": "St. Charles Parish DHSEP, Neighboring Parishes, FEMA, GOHSEP",
+  "hazards": "Tropical Cyclones",
+  "status": "Ongoing",
+  "title": "Evaluate Emergency Response Procedures",
+  "printed_pages": [
+   "4-5"
+  ],
+  "hazards_list": [
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-2",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   113
+  ],
+  "comments": "Maintained Storm Ready Status, purchase new weather station, and added HAM radio capabilities to the emergency operations center.",
+  "description": "Coordinate with the National Weather Service to improve the Parish\u2019s technical infrastructure for forecasting weather-related hazards in the Parish and improve the technical and administrative communication linkages between the Parish and the National Weather Service.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish President's Office, St. Charles Parish DHSEP, NWS",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Ongoing",
+  "title": "Improve Technical Infrastructure",
+  "printed_pages": [
+   "4-5"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "ES-4",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   113
+  ],
+  "comments": "Community Center completed in January 2014, Emergency Operations Center completed in June 2012, East Bank completed in September 2013, Sheriff's office completed, and Library (DSNAP site) install complete. New equipment will be added to critical facilities as technology changes and funding become available.",
+  "description": "Acquire the necessary infrastructure and equipment to ensure both an uninterrupted power supply at critical Parish facilities and improved surge protection for critical Parish computer and communications equipment.",
+  "funding": "Statewide Generator Program (HMGP)",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Ongoing",
+  "title": "Electrical Infrastructure Procurement",
+  "printed_pages": [
+   "4-5"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "ES-5",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   114
+  ],
+  "comments": "Upgrading of communication infrastructure and equipment will be implemented as technology changes and funding becomes available.",
+  "description": "Improve both technological and administrative communication capabilities among fire, police, 911, and other state and local emergency operations through improved planning and the upgrading of communication infrastructure and equipment.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP, St. Charles Parish Fire Departments, EMS, &Sheriff's Office",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Ongoing",
+  "title": "Emergency Services Technology Improvement",
+  "printed_pages": [
+   "4-6"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "ES-6",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   114
+  ],
+  "comments": "Partially complete, awaiting funding",
+  "description": "Raise generator and switch gear to slab level, which is plus 10'. Current elevation is plus 7'. This will prevent the hospital from having to be shut down for all switch gears to be replaced in the event that the equipment would be damaged by flood waters.",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Hospital Service District No. 1",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Raise Hospital Generator and Switch Gears",
+  "printed_pages": [
+   "4-6"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "ES-9",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   114
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Raise existing structures that will house the Parish and regional communications systems.",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Sheriff's Office",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Raise Communication System Structures",
+  "printed_pages": [
+   "4-6"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "ES-11",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   114
+  ],
+  "comments": "",
+  "description": "Back up satellite communications system for phone and internet in order to have access to patient medical records and to maintain communications with primary care health providers of patients who evacuate to the hospital.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish Hospital Service District No. 1",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "In Progress",
+  "title": "EMS Satellite Communications",
+  "printed_pages": [
+   "4-6"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-12",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   114
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Addition of a potable water storage system. Loss of water will stop all surgical and dialysis services and cause an increased risk of infection to all patients.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Hospital Service District No. 1",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Potable Water",
+  "printed_pages": [
+   "4-6"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-13",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   114
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Manual transfer generator switches installed at all public school sites (starting with potential evacuation / public entity housing for emergencies)",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Generator Switches",
+  "printed_pages": [
+   "4-6"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-16",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   115
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Replace main 350KW generators at Central Office Complex",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Central Office Complex Generator Replacement",
+  "printed_pages": [
+   "4-7"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-18",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   115
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Acquisition and installation of 30,000-gallon unleaded fuel storage tank to provide a backup fuel supply for generators so that critical facilities can continue essential operations.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish School District",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Fuel Tank Procurement",
+  "printed_pages": [
+   "4-7"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-23",
+  "group": "previous",
+  "category": "ES",
+  "pages": [
+   115
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "For the two diesel-only generators, add fuel storage capacity to increase amount stored to 4,000 gallons to enable the hospital to operate for 96 hours without outside assistance.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish Hospital Service District No. 1",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Fuel Storage",
+  "printed_pages": [
+   "4-7"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-7",
+  "group": "new",
+  "category": "ES",
+  "pages": [
+   116
+  ],
+  "comments": "",
+  "description": "Replace current generator at the east bank EMS office",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "EMS/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "East Bank EMS Generator",
+  "printed_pages": [
+   "4-8"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-8",
+  "group": "new",
+  "category": "ES",
+  "pages": [
+   116
+  ],
+  "comments": "",
+  "description": "Purchase and install a generator at the west bank EMS office",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "EMS/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "West Bank EMS Generator",
+  "printed_pages": [
+   "4-8"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-10",
+  "group": "new",
+  "category": "ES",
+  "pages": [
+   116
+  ],
+  "comments": "",
+  "description": "Purchase and install a generator at the Plantation View medical office",
+  "funding": "Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Plantation View Generator",
+  "printed_pages": [
+   "4-8"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-22",
+  "group": "new",
+  "category": "ES",
+  "pages": [
+   116
+  ],
+  "comments": "",
+  "description": "Retrofit the backup radio communications system at 911 Communications District and Bayou Gauche Tower",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish Sheriff's Office/ St. Charles Parish DHSEP",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "NEW",
+  "title": "Retrofit Radio Communications System",
+  "printed_pages": [
+   "4-8"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-24",
+  "group": "new",
+  "category": "ES",
+  "pages": [
+   116
+  ],
+  "comments": "",
+  "description": "Replace older generators with newer ones at the hospital campus",
+  "funding": "Parish Budget, Statewide Generator Program (HMGP)",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Hospital Service District No. 1",
+  "hazards": "Flooding, Thunderstorms, Tornadoes, Tropical Cyclones,",
+  "status": "NEW",
+  "title": "Generator Replacement",
+  "printed_pages": [
+   "4-8"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "NR-1",
+  "group": "previous",
+  "category": "NR",
+  "pages": [
+   117
+  ],
+  "comments": "CPRA master plan approved, continued construction of St. Charles Parish portion of Upper Barataria Protection, with planning and engineering work toward Lafourche Parish. Work with Army Corps of Engineers on Bonnet Carre is ongoing. Due to the priority plan having not been started, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Prioritize those projects outlined in the Coastal Wetlands Planning, Protection, and Restoration Act; the Louisiana Coast Area (LCA) study and the Coast 2050 Feasibility Study that address the Parish\u2019s most pressing restoration needs. This exercise should culminate in a formal plan that identifies high priority projects and justifies their priority status. Particular attention should be given to utilizing the Bonnet Carre Spillway for wetlands restoration and implementing terracing and planting projects in the LaBranche Wetlands.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish President's Office",
+  "hazards": "Coastal Hazards",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Prioritization of Coastal Hazard Projects",
+  "printed_pages": [
+   "4-9"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "NR-2",
+  "group": "previous",
+  "category": "NR",
+  "pages": [
+   117
+  ],
+  "comments": "Local Revenue priorities and tracking set up through the grants department. Future needs met through levee millage. Conduct annual analysis of resources. Due to the priority plan having not been started, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Conduct a comprehensive analysis of both existing and potential Parish revenue sources to identify adequate local funding mechanisms for meeting any potential local funding requirements for the coastal restoration projects outlined in the Coastal Wetlands Planning, Protection, and Restoration Act; the LCA study; and the Coast 2050 Feasibility Study. Incorporate findings into the aforementioned \u201cpriority plan\u201d for coastal restoration in St. Charles Parish.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish President's Office",
+  "hazards": "Coastal Hazards",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Explore Funding Sources",
+  "printed_pages": [
+   "4-9"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "NR-4",
+  "group": "previous",
+  "category": "NR",
+  "pages": [
+   118
+  ],
+  "comments": "Strategic and selected tree removal has taken place throughout the district utilizing district funds. Many more trees still need to be removed. Shallow rooted tree removal will be implemented as funds become available.",
+  "description": "Shallow-rooted tree removal at all public-school sites and administrative facilities.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish School District",
+  "hazards": "Thunderstorms, Tornadoes Tropical Cyclones",
+  "status": "In Progress",
+  "title": "Tree Removal",
+  "printed_pages": [
+   "4-10"
+  ],
+  "hazards_list": [
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "NR-5",
+  "group": "previous",
+  "category": "NR",
+  "pages": [
+   118
+  ],
+  "comments": "Davis Pond Project operating as designed",
+  "description": "Continue operation of the Davis Pond Freshwater Diversion Project to introduce fresh water, sediment, and nutrients into the Barataria Estuary.",
+  "funding": "Parish Budget, USACE Grant Funding (secured)",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "2",
+  "responsible": "St. Charles Parish Planning & Zoning Office, Coastal Zone Management, DNR, US Army Corps of Engineers",
+  "hazards": "Coastal Hazards",
+  "status": "Ongoing",
+  "title": "Davis Pond Freshwater Diversion",
+  "printed_pages": [
+   "4-10"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "NR-6",
+  "group": "previous",
+  "category": "NR",
+  "pages": [
+   118
+  ],
+  "comments": "Initial phase completed in 2015. New phase is out to bid with the state as of 2023.",
+  "description": "Complete the East LaBranche Shoreline Protection Project to restore marsh that has been converted to open water.",
+  "funding": "Parish Budge t, Grant Fundi ng",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "2",
+  "responsible": "St. Charles Parish Planning & Zoning Office, Coastal Zone Management, NRCS, CPRA",
+  "hazards": "Coastal Hazards",
+  "status": "Ongoing",
+  "title": "East LaBranche Shoreline Protection Project",
+  "printed_pages": [
+   "4-10"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "NR-7",
+  "group": "new",
+  "category": "NR",
+  "pages": [
+   118
+  ],
+  "comments": "",
+  "description": "Review and Implement Comprehensive Zoning Ordinance to reduce development in areas more susceptible to Land Subsidence.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP/ St. Charles Parish Planning & Zoning Office",
+  "hazards": "Coastal Hazards",
+  "status": "NEW",
+  "title": "Zoning Ordinances",
+  "printed_pages": [
+   "4-10"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "NR-8",
+  "group": "new",
+  "category": "NR",
+  "pages": [
+   118
+  ],
+  "comments": "",
+  "description": "Look for alternative draft sources for fresh water",
+  "funding": "HMGP, BRIC, FMA, Parish Budget",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "2",
+  "responsible": "St. Charles Parish Planning & Zoning Office, Coastal Zone Management, NRCS, CPRA",
+  "hazards": "Saltwater Intrusion",
+  "status": "NEW",
+  "title": "Saltwater Intrusion Planning Measures",
+  "printed_pages": [
+   "4-10"
+  ],
+  "hazards_list": [
+   "Saltwater Intrusion"
+  ]
+ },
+ {
+  "id": "NR-9",
+  "group": "new",
+  "category": "NR",
+  "pages": [
+   118
+  ],
+  "comments": "",
+  "description": "Mitigate saltwater intrusion through the introduction of fresh water through barging operations.",
+  "funding": "HMGP, BRIC, FMA, Parish Budget",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "2",
+  "responsible": "St. Charles Parish Planning & Zoning Office, Coastal Zone Management, NRCS, CPRA",
+  "hazards": "Saltwater Intrusion",
+  "status": "NEW",
+  "title": "Saltwater Intrusion Response Measures",
+  "printed_pages": [
+   "4-10"
+  ],
+  "hazards_list": [
+   "Saltwater Intrusion"
+  ]
+ },
+ {
+  "id": "P-1",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   119
+  ],
+  "comments": "St. Charles Parish has adopted the preliminary DFIRMs as construction requirements. The parish will continue to monitor the increased cost of insurance and offset with freeboard requirements.",
+  "description": "Review and update the provisions and standards of Section XX, Flood Damage Prevention, of the St. Charles Parish Zoning Ordinance to devise more effective flood protection regulations, such as freeboard requirements and more stringent zoning designations for flood prone areas.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Planning and Zoning Office, St. Charles Parish DHSEP",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Flood Protection Regulations",
+  "printed_pages": [
+   "4-11"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "P-2",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   119
+  ],
+  "comments": "PPI plan adopted in 2020. Issue new public information mailings from floodplain management staff and others. Continue to hold training with Insurance and real estate professionals.",
+  "description": "Identify, schedule, and conduct activities, above and beyond those required under the National Flood Insurance Program (NFIP), to improve the Parish\u2019s ranking under the NFIP\u2019s Community Rating System. Conducting public outreach and education efforts and providing elevation certificates in non-hazard areas should be considered as potential activities to lower the Parish\u2019s CRS rating.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Planning and Zoning Office, St. Charles Parish DHSEP",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "CRS Activities",
+  "printed_pages": [
+   "4-11"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "P-3",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   119
+  ],
+  "comments": "Sewer department continues to perform testing to identify infiltration and to repair them. New wastewater regulations were adopted in 2015 and 2017.",
+  "description": "Review and update Section IV B, Sewage Systems, of the St. Charles Parish Subdivision Regulations (Ordinance 81-8-2) in order to develop more stringent regulations requiring new and replacement sanitary sewage systems to minimize or eliminate infiltration of flood waters into the systems and discharge from the systems into flood waters.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Planning and Zoning Office, St. Charles Parish DHSEP",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Sewer System Regulations",
+  "printed_pages": [
+   "4-11"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "P-4",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   120
+  ],
+  "comments": "While this action item has been discussed, no structural progress has been made. Therefore, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Study the feasibility of implementing an impact fee program or similar mechanism to retrofit existing sewage lift stations, sewer lines, and treatment plants to improve the effectiveness and the capacity of the existing wastewater treatment infrastructure.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Planning and Zoning Office, Agricultural Center",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over from 2020 Plan",
+  "title": "Retrofit Sewer Infrastructure",
+  "printed_pages": [
+   "4-12"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "P-5",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   120
+  ],
+  "comments": "New structures will be added as changes occur",
+  "description": "Develop and maintain a comprehensive Geographic Information System that will include the following data: 1. All properties and parcels in the parish 2. Hazard areas 3. Service districts 4. Public works facilities 5. Transportation infrastructure 6. Special needs residents.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish Planning and Zoning Office, GIS Department",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Ongoing",
+  "title": "Develop GIS Capabilities",
+  "printed_pages": [
+   "4-12"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "P-7",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   120
+  ],
+  "comments": "Ongoing, will continue to update as levee systems are assessed within the parish.",
+  "description": "Prepare a levee map with accurate information pertaining to all federal and non-federal levees within the parish.",
+  "funding": "Staff Time",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "GIS Department, St. Charles Parish Planning and Zoning Office",
+  "hazards": "Levee Failure",
+  "status": "Ongoing",
+  "title": "Levee Map",
+  "printed_pages": [
+   "4-12"
+  ],
+  "hazards_list": [
+   "Levee Failure"
+  ]
+ },
+ {
+  "id": "P-8",
+  "group": "previous",
+  "category": "P",
+  "pages": [
+   120
+  ],
+  "comments": "A case basis through Community Services Health and Safety Program has been identified.",
+  "description": "Develop an ongoing program to provide air-conditioners to elderly and disadvantaged St. Charles Parish citizens who are unable to obtain one on their own.",
+  "funding": "Parish Budget/ Local Grant Funding : Entergy, DOW, United Way, etc.",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "2,3",
+  "responsible": "St. Charles Parish DHSEP, St. Charles Parish Planning and Zoning Office, Fire Department, Sheriff's Office",
+  "hazards": "Excessive Heat",
+  "status": "Ongoing",
+  "title": "Cooling Measures",
+  "printed_pages": [
+   "4-12"
+  ],
+  "hazards_list": [
+   "Excessive Heat"
+  ]
+ },
+ {
+  "id": "P-9",
+  "group": "new",
+  "category": "P",
+  "pages": [
+   120
+  ],
+  "comments": "",
+  "description": "Identify locations to install cooling/misting stations in areas with higher concentrations of vulnerable populations.",
+  "funding": "Parish Budget/ Local Grant Funding: Entergy, DOW, United Way, etc.",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "2,3",
+  "responsible": "St. Charles Parish DHSEP, St. Charles Parish Planning and Zoning Office, Fire Department, Sheriff's Office",
+  "hazards": "Excessive Heat",
+  "status": "NEW",
+  "title": "Cooling Areas",
+  "printed_pages": [
+   "4-12"
+  ],
+  "hazards_list": [
+   "Excessive Heat"
+  ]
+ },
+ {
+  "id": "PI-1",
+  "group": "previous",
+  "category": "PI",
+  "pages": [
+   121
+  ],
+  "comments": "Education on repetitive loss structures is available via the All Hazards Guide. Brochures should be updated to include new programs (BRIC)",
+  "description": "Provide brochures and other publications through media, mail, libraries, Post Offices, and/or the Internet that explain (1) the definition of \u201crepetitive loss structure\u201d and (2) the options available to owners of repetitive loss structures.",
+  "funding": "Local Funding; est. $50,000",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "RPL Property Education",
+  "printed_pages": [
+   "4-13"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "PI-2",
+  "group": "previous",
+  "category": "PI",
+  "pages": [
+   121
+  ],
+  "comments": "A public education campaign has been completed through presentations and printable materials. A youth education program began in 2019.",
+  "description": "Coordinate a public education campaign to keep Parish residents informed about ongoing changes and improvements to the hurricane evacuation contra-flow transportation plan.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP, Public Information Office",
+  "hazards": "Tropical Cyclones",
+  "status": "Ongoing",
+  "title": "Tropical Cyclone Education",
+  "printed_pages": [
+   "4-13"
+  ],
+  "hazards_list": [
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PI-3",
+  "group": "previous",
+  "category": "PI",
+  "pages": [
+   121
+  ],
+  "comments": "Education on tornadoes is available via the All Hazards Guide.",
+  "description": "Develop a tornado awareness brochure that includes hazard information and measures that may be taken to protect life and property during a tornado event. Make brochures available throughout the parish.",
+  "funding": "Local Funding; est. $10,000",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP, Public Information Office",
+  "hazards": "Tornadoes",
+  "status": "Ongoing",
+  "title": "Tornado Education",
+  "printed_pages": [
+   "4-13"
+  ],
+  "hazards_list": [
+   "Tornadoes"
+  ]
+ },
+ {
+  "id": "PI-4",
+  "group": "previous",
+  "category": "PI",
+  "pages": [
+   121
+  ],
+  "comments": "This exercise is completed annually by the parish.",
+  "description": "Develop a public-speaking series to include topics such as types of natural disasters, how to develop a family disaster plan, how to develop a business continuity plan, and simple types of mitigation projects for homeowners. Offer these engagements to civic groups, church groups, business groups and others throughout St Charles Parish",
+  "funding": "Staff Time",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP, Public Information Organizations",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Ongoing",
+  "title": "All Hazards Education Seminar",
+  "printed_pages": [
+   "4-13"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "PI-5",
+  "group": "previous",
+  "category": "PI",
+  "pages": [
+   122
+  ],
+  "comments": "Drought education is ongoing and being conducted at county agents office.",
+  "description": "Publish and distribute pamphlets on agricultural drought management strategies.",
+  "funding": "Local Funding; est. $10,000",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Drought",
+  "status": "Ongoing",
+  "title": "Drought Education",
+  "printed_pages": [
+   "4-14"
+  ],
+  "hazards_list": [
+   "Drought"
+  ]
+ },
+ {
+  "id": "PI-7",
+  "group": "previous",
+  "category": "PI",
+  "pages": [
+   122
+  ],
+  "comments": "St. Charles Parish's All Hazards Guide is published and mailed bi-annually to residents. Numerous presentations are held throughout the community annually and videos are played daily on public access channel.",
+  "description": "Educate St. Charles Parish residents regarding all hazards in the form of forums, brochures, or web pages.",
+  "funding": "Staff Time",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP, Public Information Office",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Ongoing",
+  "title": "All Hazards Education",
+  "printed_pages": [
+   "4-14"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "PI-8",
+  "group": "new",
+  "category": "PI",
+  "pages": [
+   122
+  ],
+  "comments": "",
+  "description": "Encourage voluntary water conservation during times of Extreme Heat and/or Drought Conditions via Public Service Announcement/Apparatus.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Drought, Excessive Heat",
+  "status": "NEW",
+  "title": "Water Saving Ordinances",
+  "printed_pages": [
+   "4-14"
+  ],
+  "hazards_list": [
+   "Drought",
+   "Excessive Heat"
+  ]
+ },
+ {
+  "id": "PI-9",
+  "group": "new",
+  "category": "PI",
+  "pages": [
+   122
+  ],
+  "comments": "",
+  "description": "Develop and disseminate information related to best practices for land fill materials to remediate potential impacts of land subsidence in identified vulnerable areas.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Coastal Hazards",
+  "status": "NEW",
+  "title": "Coastal Hazards Education",
+  "printed_pages": [
+   "4-14"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "PI-10",
+  "group": "new",
+  "category": "PI",
+  "pages": [
+   122
+  ],
+  "comments": "",
+  "description": "Create public educational material on levee purpose, safety, and construction.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Levee Failure",
+  "status": "NEW",
+  "title": "Levee Failure Education",
+  "printed_pages": [
+   "4-14"
+  ],
+  "hazards_list": [
+   "Levee Failure"
+  ]
+ },
+ {
+  "id": "PI-11",
+  "group": "new",
+  "category": "PI",
+  "pages": [
+   122
+  ],
+  "comments": "",
+  "description": "Community Outreach in cooperation with Louisiana State Fire Marshall\u2019s Office on the dangers and illegality of marsh fires. (This is our biggest wildfire concern as these are intentionally set by commercial trappers and hunters annually).",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Wildfires",
+  "status": "NEW",
+  "title": "Wildfire Education",
+  "printed_pages": [
+   "4-14"
+  ],
+  "hazards_list": [
+   "Wildfires"
+  ]
+ },
+ {
+  "id": "PP-1",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   123
+  ],
+  "comments": "All severe repetitive loss and repetitive loss properties have all been given the opportunity to participate. Add new RL/SRL properties to funding list as designations change.",
+  "description": "At the discretion of the property owners, either acquire or elevate repetitive loss structures throughout the Parish, giving priority to \u201ctarget\u201d repetitive loss structures.",
+  "funding": "Parish Budget/ FEMA Hazard Mitigation Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Grants Office",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "RPL Property Acquisition",
+  "printed_pages": [
+   "4-15"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "PP-2",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   123
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "In association with Louisiana State University Cooperative Extension Services, provide technical assistance to St. Charles Parish farmers in the form of forums, brochures, or web pages regarding possible funding sources for and the installation of irrigation systems to protect crops from drought conditions.",
+  "funding": "Staff Time",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1",
+  "responsible": "St. Charles Parish DHSEP, LSU Agricultural Extension",
+  "hazards": "Drought",
+  "status": "Not Started - Carried Over",
+  "title": "Crop Protection",
+  "printed_pages": [
+   "4-15"
+  ],
+  "hazards_list": [
+   "Drought"
+  ]
+ },
+ {
+  "id": "PP-3",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   123
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Addition of storm screens to the Community Health Center Loss of windows will damage the facility and render it unusable for some time. Include the addition of an emergency generator.",
+  "funding": "Parish Budget/ HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish Community Health Center",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones",
+  "status": "Not Started - Carried Over",
+  "title": "Storm Equipment Procurement",
+  "printed_pages": [
+   "4-15"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-4",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   123
+  ],
+  "comments": "Action is partially complete. The plan is to add shutters to schools as funding becomes available",
+  "description": "Acquisition and installation of Hurricane Shutters on all public school sites.",
+  "funding": "Parish Budget/ HMGP Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish School District, St. Charles Parish Grants Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones",
+  "status": "In Progress",
+  "title": "Hurricane Shutter Procurement",
+  "printed_pages": [
+   "4-15"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-5",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   124
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Acquisition and installation of Hurricane Shutters on all public school administrative facilities.",
+  "funding": "Parish Budget/ HMGP Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish School District, St. Charles Parish Grants Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones",
+  "status": "Not Started - Carried Over",
+  "title": "Hurricane Shutter Procurement",
+  "printed_pages": [
+   "4-16"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-6",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   124
+  ],
+  "comments": "The public school maintenance facility has received and installed a generator. However, the parish is waiting on additional funding to harden/retrofit other facilities.",
+  "description": "Harden / Retrofit the public school maintenance facility, include the addition of an emergency generator set.",
+  "funding": "Parish Budget/ HMGP Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish School District, St. Charles Parish Grants Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones",
+  "status": "In Progress",
+  "title": "Public School Retrofit/Generator",
+  "printed_pages": [
+   "4-16"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-7",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   124
+  ],
+  "comments": "St. Charles Parish continues to enforce the Louisiana Uniform Building Code. St. Charles Parish also continues to encourage improved building techniques through discussion and literature distribution, but so far, only on a volunteer basis",
+  "description": "Consider mitigation measures that will enhance the performance of new buildings, expansions, or infrastructure during high wind and flood events, as these projects are proposed. This may include hardening structures, installing hurricane clips, or elevating utilities.",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Planning and Zoning Office, St. Charles Parish DHSEP, St. Charles Parish President's Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones",
+  "status": "Ongoing",
+  "title": "New Construction Retrofit",
+  "printed_pages": [
+   "4-16"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-9",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   124
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Consider providing storm shelters at critical facility sites.",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish President's Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones",
+  "status": "Not Started - Carried Over",
+  "title": "Storm Shelters",
+  "printed_pages": [
+   "4-16"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-10",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   124
+  ],
+  "comments": "Update new RL structures as property statuses change.",
+  "description": "Elevation of Repetitive Loss Structures",
+  "funding": "Parish Budget/ FEMA Hazard Mitigation Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Grants Office",
+  "hazards": "Flooding",
+  "status": "In Progress",
+  "title": "RPL Structure Elevations",
+  "printed_pages": [
+   "4-16"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "PP-11",
+  "group": "previous",
+  "category": "PP",
+  "pages": [
+   124
+  ],
+  "comments": "Update new SRL structures as property statuses change.",
+  "description": "Elevation of Severe Repetitive Loss Structures",
+  "funding": "Parish Budget/ FEMA Hazard Mitigation Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Grants Office",
+  "hazards": "Flooding",
+  "status": "In Progress",
+  "title": "Severe RPL Structure Elevations",
+  "printed_pages": [
+   "4-16"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "PP-12",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   125
+  ],
+  "comments": "",
+  "description": "Vegetate coastal shore areas with appropriate grasses where feasible to reduce the risk of Coastal Erosion and Saltwater Intrusion for \u201cAt Risk\u201d areas identified in the Coastal Wetlands Planning, Protection, and Restoration Act; the Louisiana Coast Area (LCA) study and the Coast 2050",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Planning and Zoning Office, Coastal Zone Management",
+  "hazards": "Coastal Hazards",
+  "status": "NEW",
+  "title": "Vegetation Implementation",
+  "printed_pages": [
+   "4-17"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "PP-13",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   125
+  ],
+  "comments": "",
+  "description": "Harden coastal shore areas with permanent structures such as sea walls where feasible to reduce the risk of Coastal Erosion and Saltwater Intrusion for \u201cAt Risk\u201d areas identified in the Coastal Wetlands Planning, Protection, and Restoration Act; the Louisiana Coast Area (LCA) study and the Coast 2050 Feasibility Study.",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Planning and Zoning Office, Coastal Zone Management",
+  "hazards": "Coastal Hazards",
+  "status": "NEW",
+  "title": "Shore Structures",
+  "printed_pages": [
+   "4-17"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "PP-14",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   125
+  ],
+  "comments": "",
+  "description": "Seek to implement flood control and drainage improvements/ measures in levee protected areas so as to reduce losses and impacts due to levee structural failure.",
+  "funding": "Parish Budget/ BRIC, HMGP, FMA, CDBG, Statewide Flood Control, GOMESA, CPRA, LGAP, Capital Outlay",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Planning and Zoning Office",
+  "hazards": "Levee Failure",
+  "status": "NEW",
+  "title": "Levee Area Drainage Improvements",
+  "printed_pages": [
+   "4-17"
+  ],
+  "hazards_list": [
+   "Levee Failure"
+  ]
+ },
+ {
+  "id": "PP-15",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   125
+  ],
+  "comments": "",
+  "description": "Implement areas of defensible space for critical assets located in Moderate to High wildfire vulnerability areas.",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Planning and Zoning Office",
+  "hazards": "Wildfires",
+  "status": "NEW",
+  "title": "Defensible Space",
+  "printed_pages": [
+   "4-17"
+  ],
+  "hazards_list": [
+   "Wildfires"
+  ]
+ },
+ {
+  "id": "PP-16",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   125
+  ],
+  "comments": "",
+  "description": "Implement the defensible space methodology around all public works infrastructure to ensure protection from tree/limb breakage during winter storm events.",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Planning and Zoning Office",
+  "hazards": "Winter Weather",
+  "status": "NEW",
+  "title": "Public Works Protection",
+  "printed_pages": [
+   "4-17"
+  ],
+  "hazards_list": [
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "PP-17",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Review inventory and obtain equipment to assist Louisiana Department of Transportation and Development in keeping roadways open to allow for free movement of emergency service vehicles.",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "3",
+  "responsible": "St. Charles Parish DHSEP",
+  "hazards": "Winter Weather",
+  "status": "NEW",
+  "title": "Winter Weather Equipment",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "PP-18",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Study areas impacted by saltwater intrusion to determine how salinities are changing",
+  "funding": "Parish Budget/ Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "2,3",
+  "responsible": "St. Charles Parish Planning and Zoning Office",
+  "hazards": "Coastal Hazards",
+  "status": "NEW",
+  "title": "Saltwater Intrusion Study",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "PP-19",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Install hurricane proof windows and shutters at the east bank and west bank EMS offices",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "EMS/ St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Hurricane Proofing - EMS",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-20",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Harden Landry Alternative Center for hurricane resistance",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish School District/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Hurricane Proofing - Landry Alternative Center",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-21",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Harden Harry Hurst Middle School for hurricane resistance",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish School District/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Hayden Hurst Hurricane Hardening",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-22",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Inspection and upgrade of hospital windows across the campus to be hurricane proof",
+  "funding": "Parish Budget/BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Hospital Service District 1/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Hospital Hurricane Proofing",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-23",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Secure or retrofit outdoor maintenance plant area",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Hospital Service District 1/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Maintenance Plan Retrofitting",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-24",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Retrofit three main entrances with hurricane proof vestibules",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Hospital Service District 1/St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "Hospital Hurricane Retrofitting",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "PP-25",
+  "group": "new",
+  "category": "PP",
+  "pages": [
+   126
+  ],
+  "comments": "",
+  "description": "Construct new gymnasiums and harden existing gymnasiums throughout the parish to provide shelters during severe weather",
+  "funding": "Parish Budget/ BRIC, HMGP Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "Parks and Recreation/ St. Charles Parish DHSEP",
+  "hazards": "Flooding, Tropical Cyclones, Thunderstorms",
+  "status": "NEW",
+  "title": "New Gym Construction",
+  "printed_pages": [
+   "4-18"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "S-1",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   127
+  ],
+  "comments": "",
+  "description": "Evaluate drainage patterns throughout the Parish in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both newly developing areas of the Parish and more established areas.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Drainage Evaluations",
+  "printed_pages": [
+   "4-19"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-2",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   127
+  ],
+  "comments": "",
+  "description": "Implement the Riverbend Jack and Bore project, consisting of the installation of a 60\u201d and 48\u201d diameter steel drainage culvert under the KCS railroad and a 48\u201d diameter steel culvert under the CN/IC railroad in order to improve stormwater drainage in the St. Rose community.",
+  "funding": "Parish Budget, CDBG, Statewide Flood Control, GOMESA, CPRA, LGAP, Capital Outlay",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Draining and Culvert Implementations",
+  "printed_pages": [
+   "4-19"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-3",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   127
+  ],
+  "comments": "",
+  "description": "Implement the Delta Drive Jack and Bore project, consisting of the installation of two 42\u201d diameter steel drainage culverts under the CN/IC railroad in order to improve stormwater drainage in the St. Rose community.",
+  "funding": "Parish Budget, CDBG, Statewide Flood Control, GOMESA, CPRA, LGAP, Capital Outlay Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Stormwater Drainage Improvement",
+  "printed_pages": [
+   "4-19"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-7",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   127
+  ],
+  "comments": "Engineering work has been completed. Implement Canal A and Dunleith Canal Intersection Upgrade. However, the parish is awaiting on the funding to complete this project. Because of this, the action will be carried over into this new plan.",
+  "description": "Ormond: Complete final design work and subsequently implement the \u201cCanal A\u201d and Dunleith Canal Intersection Upgrade in order to realign and stabilize \u201cCanal A\u201d at the Dunleith Canal in Destrehan. This project will result in enhanced drainage flow in the Destrehan community.",
+  "funding": "Parish Budget, CDBG, Statewide Flood Control, GOMESA, CPRA, LGAP, Capital Outlay Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Enhanced Drainage in Destrehan",
+  "printed_pages": [
+   "4-19"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-8",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   128
+  ],
+  "comments": "While temporary pumps have been in place since the previous plan, the parish is still awaiting funding to construct this pump station. Because of this, the action has been labeled as not started and will be carried over into this new plan.",
+  "description": "Design and construct the Vial Pump Station. This project will provide a new pump station along the Vial Canal to improve drainage capacity in the Hahnville community.",
+  "funding": "Parish Budget, CDBG, GOMESA, LGAP, Capital Outlay, BRIC, HMGP, FMA Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over",
+  "title": "Vial Pump Station",
+  "printed_pages": [
+   "4-20"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-10",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   128
+  ],
+  "comments": "Since this project is still awaiting funding, this action is labeled as not started and will be carried over from the previous plan.",
+  "description": "Des Allemands: Design and install the Tibby Pump Station Bar Screen Cleaner, Pump Station Cover, and Deck in order to upgrade the functioning of the Tibby Pump Station in Des Allemands.",
+  "funding": "Parish Budget, CDBG, Statewide Flood Control, GOMESA, CPRA, LGAP, Capital Outlay, HMGP, FMA Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over",
+  "title": "Tibby Pump Station",
+  "printed_pages": [
+   "4-20"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-17",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   128
+  ],
+  "comments": "The parish has already improved drainage around Ormond Nursing Home with the addition of two culverts.",
+  "description": "Ormond: Design and implement the Ormond Drainage Improvement project, which will entail making general drainage enhancements in the vicinity of the Ormond Nursing Home in Destrehan.",
+  "funding": "Parish Budget, CDBG, LGAP, State General Fund Grant Funding",
+  "priority": "High",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Ongoing",
+  "title": "Ormond Drainage Improvement",
+  "printed_pages": [
+   "4-20"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-18",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   128
+  ],
+  "comments": "While the design has been complete for the project, the parish is still awaiting funding to install culverts under the CN/IC railroad. For that reason, this action is labeled as not started and will be carried over into this new plan.",
+  "description": "Almedia: Design and construct the Oakland Jack and Bore project, consisting of the installation of steel culverts under the CN/IC railroad to improve drainage in the vicinity of Oakland Ridge Lane in St. Rose.",
+  "funding": "Parish Budget, CDBG Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over",
+  "title": "Oakland Jack and Bore",
+  "printed_pages": [
+   "4-20"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-19",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   128
+  ],
+  "comments": "While the design has been complete for the project, the parish is still awaiting funding to install culverts under the CN/IC railroad. For that reason, this action is labeled as not started and will be carried over into this new plan.",
+  "description": "Almedia: Design and implement the Fairfield Jack and Bore project which will entail the installation of steel culverts under the CN/IC railroad at the Fairfield Pump Station in St. Rose.",
+  "funding": "Parish Budget, CDBG Grant Funding",
+  "priority": "Low",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over",
+  "title": "Fairfield Jack and Bore",
+  "printed_pages": [
+   "4-20"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-35",
+  "group": "previous",
+  "category": "S",
+  "pages": [
+   128
+  ],
+  "comments": "Design and permitting has been completed for this action. However, since no structural progress has been made towards this",
+  "description": "NORCO Increase pump capacity at the Engineer's Canal pump station.",
+  "funding": "Parish Budget, GOMESA Bond Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Not Started - Carried Over",
+  "title": "Engineer's Canal Pump",
+  "printed_pages": [
+   "4-20"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-36",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   129
+  ],
+  "comments": "",
+  "description": "Saferoom-2- story multi-use saferoom",
+  "funding": "Parish Budget, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Office of Emergency Management",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Saltwater Intrusion, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "NEW",
+  "title": "All Hazards Safe Room",
+  "printed_pages": [
+   "4-21"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Saltwater Intrusion",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "S-37",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   129
+  ],
+  "comments": "",
+  "description": "Hospital Emergency Power \u2013 Purchase generator equipped to handle the electric load of the entire hospital, install new switch gear and other related equipment.",
+  "funding": "Parish Budget, Statewide Generator Program Funding, Hospital",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Hospitals",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "NEW",
+  "title": "Hospital Emergency Power",
+  "printed_pages": [
+   "4-21"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "S-38",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   129
+  ],
+  "comments": "",
+  "description": "Retrofit existing facilities throughout parish",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Saltwater Intrusion, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "NEW",
+  "title": "Retrofit Parish Facilities",
+  "printed_pages": [
+   "4-21"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Saltwater Intrusion",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "S-39",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   130
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Montz - CNRR Jack and Bores \u2022 Montz Pump Station Number 1 at CNRR \u2022 Montz Pump Station Number 1 at KCSRR \u2022 Montz - Coulee Canal Improvements",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, CPRA Surplus, CPRA GOMESA Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Montz Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-22"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-40",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   130
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Norco - Canal and Drainage Improvements \u2022 Norco- Clayton Pond Improvements \u2022 Norco - Engineers Canal Sheetpile Project",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Norco Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-22"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-41",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   131
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 New Sarpy - Upgrade of Schexnaydre Pump Station \u2022 New Sarpy - CNRR Jack and Bores \u2022 New Sarpy - Canal Improvements (Troxclair, Vans Lane, Schexnayder Lane, New East Canal) \u2022 New Sarpy - Upgrade of New Sarpy Pump Station",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "New Sarpy Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-23"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-42",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   131
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Ormond - Canal A Improvements \u2022 Drainage Structure for Carriage/Houmas & A Canals \u2022 Carriage Canal Widening \u2022 Carriage/Dunleith Drainage Canal Structure \u2022 CNRR Culvert Crossing in Ormond \u2022 Ormond - Destrehan Number 2 Pump Station Improvements \u2022 Murray Hill and Destrehan Dr. Drainage Improvements \u2022 Ormond Oaks Channel",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding, CDBG-MIT Funding, LGAP Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Ormond Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-23"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-43",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   132
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 St. Rose Watershed (Canal Widening) \u2022 Replace and upgrade Oak Street Pump Station \u2022 Replace and upgrade 4th Street Pump Station",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "St. Rose Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-24"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-44",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   132
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Diane Pump Station and Sump Upgrade \u2022 Diane Place - CNRR Jack and Bores",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Dianne Place Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-24"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-45",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   133
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Bar None - CNRR Jack and Bores",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Bar None Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-25"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-46",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   133
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Turtle Pond Watershed Drainage Improvements",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Turtle Pond Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-25"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-47",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   134
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Almedia Watershed Drainage Improvements",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Almedia Drainage Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-26"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-48",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   134
+  ],
+  "comments": "Projects including but not limited to the following:",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Destrehan Plantation Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-26"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-49",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   135
+  ],
+  "comments": "Projects including but not limited to the following:",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Plantation Business Center Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-27"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-50",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   135
+  ],
+  "comments": "Projects including but not limited to the following:",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Destrehan West Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-27"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-51",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   136
+  ],
+  "comments": "Projects including but not limited to the following:",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Destrehan East Area (2021 East Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-28"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-52",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   136
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Ama - Kennedy St. Pump Station \u2022 Ama - Kennedy St. Pump Station Outfit Canals \u2022 Ama - UPR Drainage Ditch and Outfall Drainage Improvements \u2022 Lemoine Lane/Hirsch/St. Mark St. Drainage Improvements \u2022 Zeller St. Drainage Improvements \u2022 Ama Pump Station Generator",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Ama - Sellers Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-28"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-53",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   137
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 River Park Drive and Sunset Court Drainage Improvements \u2022 King and Hahn St. Drainage Improvements \u2022 River Road Estates Drainage Improvements \u2022 UPRR Jack and Bore Hahnville \u2022 Hahnville Drainage Canals Maintenance",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding, STORM Act Revolving Loan",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Hahnville #1 Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-29"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-54",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   137
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Bamboo St. Drainage Improvements \u2022 Fashion Plantation Estates, Avalon Subdivision, Courthouse Lane Drainage Improvements \u2022 Riverplace Estates Drainage Improvements \u2022 Hahnville Drainage Canals Maintenance",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding, STORM Act Revolving Loan",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Hahnville #2 Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-29"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-55",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   138
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Old Luling UPRR Jack and Bores \u2022 Barriere Pump Station Upgrade \u2022 Lone Star Drive Drainage Improvements",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Luling / Luling I-310 Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-30"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-56",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   138
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Grand Ridge Hole 2 Drainage Improvements \u2022 Davis Drive Drainage Improvements \u2022 Mimosa Avenue Box Culvert \u2022 Willowdale Pump Station Sump and Canal Improvement \u2022 Peterson Canal Channel Widening \u2022 Asphodel Drive Drainage Improvements \u2022 Primrose Canal Cleaning and Improvements",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Mimosa / Willowdale Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-30"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-57",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   139
+  ],
+  "comments": "Projects including but not limited to the following: \u2022 Des Allemands Bulkhead Phase 1 Permanent Repair \u2022 Des Allemands Bulkhead Phase 2 \u2022 Sunset Auto Bar Screen \u2022 Sunset Pump Station Upgrade",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding, SCP GOMESA, Capital Outlay Grant Funding, CPRA Surplus Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Paradis, Des Allemands, Sunset Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-31"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-58",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   139
+  ],
+  "comments": "Projects including but not limited to the following:",
+  "description": "Evaluate drainage patterns for the area in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both new developments and more established areas. Identify projects to be completed to implement drainage improvements.",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "NEW",
+  "title": "Killona / Taft Watershed (2021 West Bank Master Drainage Plan)",
+  "printed_pages": [
+   "4-31"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-59",
+  "group": "new",
+  "category": "S",
+  "pages": [
+   139
+  ],
+  "comments": "",
+  "description": "Install Reverse Osmosis equipment at water treatment facilities and retrofit existing treatment plants to accept equipment",
+  "funding": "Parish Budget, BRIC, HMGP Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Saltwater Intrusion",
+  "status": "NEW",
+  "title": "Saltwater Intrusion Infrastructure",
+  "printed_pages": [
+   "4-31"
+  ],
+  "hazards_list": [
+   "Saltwater Intrusion"
+  ]
+ },
+ {
+  "id": "ES-15",
+  "group": "completed",
+  "category": "ES",
+  "pages": [
+   140
+  ],
+  "comments": "Six additional panels installed with the completion of this project",
+  "description": "Installation of distribution monitoring panels in order for the parish to provide safe drinking water to schools, hospitals, nursing homes, shelters, etc.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "2",
+  "responsible": "St. Charles Parish Waterworks",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones, Tornadoes",
+  "status": "Completed",
+  "title": "Drinking Water Initiatives",
+  "printed_pages": [
+   "4-32"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-17",
+  "group": "completed",
+  "category": "ES",
+  "pages": [
+   140
+  ],
+  "comments": "",
+  "description": "Acquisition and installation of a diesel fuel storage tank (up to 30,000) to provide a backup fuel supply for generators so that critical facilities can continue essential operations.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "3",
+  "responsible": "St. Charles Parish School District",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones, Tornadoes",
+  "status": "Completed",
+  "title": "Fuel Storage Tank",
+  "printed_pages": [
+   "4-32"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-19",
+  "group": "completed",
+  "category": "ES",
+  "pages": [
+   140
+  ],
+  "comments": "",
+  "description": "Engineer and construct an emergency fueling pad to allow the establishment of an emergency vehicle refueling site during disaster recovery. This will afford Emergency Services the ability to continue operations and services during disaster events when electrical utilities are not available.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "3",
+  "responsible": "St. Charles Parish Sheriff's Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones, Tornadoes",
+  "status": "Completed",
+  "title": "Emergency Fueling Pad",
+  "printed_pages": [
+   "4-32"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-20",
+  "group": "completed",
+  "category": "ES",
+  "pages": [
+   140
+  ],
+  "comments": "",
+  "description": "Elevate the East Bank Water Plant generator",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "2,3",
+  "responsible": "St. Charles Parish Waterworks",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Generator Elevation",
+  "printed_pages": [
+   "4-32"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "ES-21",
+  "group": "completed",
+  "category": "ES",
+  "pages": [
+   140
+  ],
+  "comments": "",
+  "description": "Elevate the West Bank Water Plant generator",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "2,3",
+  "responsible": "St. Charles Parish Waterworks",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Generator Elevation",
+  "printed_pages": [
+   "4-32"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "NR-3",
+  "group": "completed",
+  "category": "NR",
+  "pages": [
+   141
+  ],
+  "comments": "Coordination was conducted through Parishes Against Coastal Erosion (PACE). Priorities routed through CPRA",
+  "description": "Coordinate with the elected officials and relevant staff of neighboring parish governments to identify high-priority regional coastal restoration projects that are most critical to the economic and environmental well-being of the entire southeast Louisiana region. Submit final list of regional coastal restoration priorities to all relevant state and federal parties, such as the Army Corps of Engineers.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Planning and Zoning, Coastal Zone Management, St. Charles Parish President's Office",
+  "hazards": "Coastal Hazards",
+  "status": "Completed",
+  "title": "Coastal Restoration Projects",
+  "printed_pages": [
+   "4-33"
+  ],
+  "hazards_list": [
+   "Coastal Hazards"
+  ]
+ },
+ {
+  "id": "P-6",
+  "group": "completed",
+  "category": "P",
+  "pages": [
+   141
+  ],
+  "comments": "The GIS department has developed a live update application. The app can accept public input for the hazards and is mainly used for damage assessment after disasters. The records are verified by the EOC and floodplain staff and kept as a layer for each event.",
+  "description": "Maintain a database of all properties that sustain damage as a result of a hazard. Include information about the nature and extent of the damage. Incorporate this database into the Parish Geographic Information System. Increase communication between EOC and GIS Dept. for this information",
+  "funding": "Staff Time",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,3",
+  "responsible": "St. Charles Parish Planning and Zoning, St. Charles Parish GIS Dept., St. Charles Parish DHSEP",
+  "hazards": "Coastal Hazards, Drought, Excessive Heat, Flooding, Levee Failure, Thunderstorms, Tornadoes, Tropical Cyclones, Wildfires, Winter Weather",
+  "status": "Completed",
+  "title": "Property Damage Database",
+  "printed_pages": [
+   "4-33"
+  ],
+  "hazards_list": [
+   "Coastal Hazards",
+   "Drought",
+   "Excessive Heat",
+   "Flooding",
+   "Levee Failure",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones",
+   "Wildfires",
+   "Winter Weather"
+  ]
+ },
+ {
+  "id": "PP-8",
+  "group": "completed",
+  "category": "PP",
+  "pages": [
+   142
+  ],
+  "comments": "Completed in 2022",
+  "description": "Construction of new or retrofit old Communications Center with mitigation measures that protect during high wind and flood events. This may include hardening structures, installing hurricane clips, or elevating utilities.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish Sheriff's Office",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones, Tornadoes",
+  "status": "Completed",
+  "title": "Communications Center Renovations",
+  "printed_pages": [
+   "4-34"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "S-4",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   142
+  ],
+  "comments": "",
+  "description": "Evaluate drainage patterns throughout the Parish in the context of recent drainage improvements and in light of anticipated land use changes. Evaluate the need for additional drainage and flood control measures for both newly developing areas of the Parish and more established areas.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Willowdale Pump Station",
+  "printed_pages": [
+   "4-34"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-5",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   142
+  ],
+  "comments": "",
+  "description": "Stabilization of the Dunleith Canal Bank to protect it from scouring and erosion.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Erosion Stabilization",
+  "printed_pages": [
+   "4-34"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-9",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   143
+  ],
+  "comments": "",
+  "description": "Finalize the design of and subsequently construct the Willowdale Pump Station Bank Stabilization II project, consisting of embankment refurbishment, fill placement, reseeding/resodding, concrete slope paving, and splash back construction to improve pumping capacity and flow from the Willowdale Pump Station. This project is part of the West Bank Hurricane Protection Levee Project",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Willowdale Pump Station",
+  "printed_pages": [
+   "4-35"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-11",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   143
+  ],
+  "comments": "",
+  "description": "Design and install the Up the Bayou Pump Station Bar Screen Cleaner, Pump Station Cover and Deck in order to upgrade the functioning of the Up the Bayou Pump Station in Des Allemands.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Bayou Pump Station",
+  "printed_pages": [
+   "4-35"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-13",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   143
+  ],
+  "comments": "",
+  "description": "Design and install the Tregle Pump Station (Eric Pump Station) Bar Screen Cleaner, Pump Station Cover and Deck in order to upgrade the functioning of the Tregle Pump Station located in Des Allemands.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Tregle Pump Station",
+  "printed_pages": [
+   "4-35"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-14",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   143
+  ],
+  "comments": "",
+  "description": "Design and install the Cortez Pump Station Bar Screen Cleaner, Pump Station Cover and Deck in order to upgrade the functioning of the Cortez Pump Station located in Des Allemands.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Cortez Pump Station",
+  "printed_pages": [
+   "4-35"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-15",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   143
+  ],
+  "comments": "",
+  "description": "Design and implement the Fairfield Pump Station Upgrade project, consisting of increasing the pump station capacity and improving the structural components of the Fairfield Pump Station in St. Rose.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Fairfield Pump Station",
+  "printed_pages": [
+   "4-35"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-16",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   144
+  ],
+  "comments": "",
+  "description": "Design and implement the Oakland Pump Station Upgrade project, consisting of increasing the pump station capacity and improving the structural components of the Oakland Pump Station in St. Rose.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Oakland Pump Station",
+  "printed_pages": [
+   "4-36"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-20",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   144
+  ],
+  "comments": "",
+  "description": "Evaluate Engineering options and design to alleviate the flooding problem along Canal #10 and improve drainage in the Bayou Gauche community. Design will include the construction of a new Pump Station with location to be determined from the Engineering study.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Bayou Gauche Drainage Improvement",
+  "printed_pages": [
+   "4-36"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-22",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   144
+  ],
+  "comments": "",
+  "description": "Design and Implement improvements to increase capacity and efficiency of the Coronado Park drainage system.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Coronado Park",
+  "printed_pages": [
+   "4-36"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-23",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   144
+  ],
+  "comments": "",
+  "description": "Design and implement installation of a new Pump Station for Riverbend Park.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Riverbend Park",
+  "printed_pages": [
+   "4-36"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-24",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   144
+  ],
+  "comments": "",
+  "description": "Design and implement improved capacity and stabilization of the Blouin Canal in order to reduce erosion and improve pumping capacity. This project is part of the West Bank Hurricane Protection Levee Project",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Blouin Canal",
+  "printed_pages": [
+   "4-36"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-25",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   144
+  ],
+  "comments": "",
+  "description": "Complete final design work and implement the Primrose Canal Upgrade in order to increase efficiency and stabilization of the canal. This project will result in enhanced drainage flow for the West Bank community.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Primrose Canal Upgrade",
+  "printed_pages": [
+   "4-36"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-27",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "Complete final design work and implement the Cousins Canal Upgrade in order to increase efficiency and stabilization of the canal. This project will result in enhanced drainage flow for the West Bank community. This is part of the West Bank Hurricane Protection Levee Project",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "1-5 years",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Cousins Canal Upgrade",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-28",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "Boring of Rolling Canal Crossing/Distribution Lines",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Rolling Canal",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-29",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "Blouin Canal Road Crossing Culvert Improvements. This is part of the West Bank Hurricane Protection Levee Project.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Blouin Canal",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-30",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "NOLA Pump Station Auto Bar Screen Cleaner",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "NOLA Pump Station",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-31",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "Design and Implement improvements to increase capacity and efficiency of the Sunset Pump Station.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Sunset Pump Station",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-32",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "Design and construct Magnolia Pump Station. This is part of the West Bank Hurricane Protection Levee Project.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Magnolia Pump Station",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-33",
+  "group": "completed",
+  "category": "S",
+  "pages": [
+   145
+  ],
+  "comments": "",
+  "description": "Design and implement Mimosa drainage improvements to increase conveyance and construct new pump station.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Completed",
+  "title": "Mimosa Drainage Improvements",
+  "printed_pages": [
+   "4-37"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "ES-3",
+  "group": "deleted",
+  "category": "ES",
+  "pages": [
+   146
+  ],
+  "comments": "Participate in Area Maritime Security Committee and FSO Monthly Meeting",
+  "description": "Coordinate with the Coast Guard, Department of Homeland Security, and private industry to develop a program of regular, comprehensive evaluations of security surrounding fixed hazardous material sites. Coordinate with local, state, and federal law enforcement agencies as well as private sector security entities to implement suggested measures to improve security around these facilities.",
+  "funding": "Staff Time",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2,3",
+  "responsible": "St. Charles Parish DHSEP, U.S. Coast Guard, Industry, Port of South Louisiana",
+  "hazards": "Hazardous Materials",
+  "status": "Deleted - Not a profiled hazard",
+  "title": "Hazardous Materials Sites",
+  "printed_pages": [
+   "4-38"
+  ],
+  "hazards_list": [],
+  "hazards_other": "Hazardous Materials"
+ },
+ {
+  "id": "ES-14",
+  "group": "deleted",
+  "category": "ES",
+  "pages": [
+   146
+  ],
+  "comments": "Additional research revealed that this project is not feasible due to initial costs and cost of ongoing maintenance. This project is deleted from further consideration.",
+  "description": "Installation of Electric Actuators in the Distribution System to maintain essential supplies of water to continue essential operations at critical facilities.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "2,3",
+  "responsible": "St. Charles Parish Waterworks",
+  "hazards": "Flooding, Thunderstorms, Tropical Cyclones, Tornadoes",
+  "status": "Deleted",
+  "title": "Electric Actuators",
+  "printed_pages": [
+   "4-38"
+  ],
+  "hazards_list": [
+   "Flooding",
+   "Thunderstorms",
+   "Tornadoes",
+   "Tropical Cyclones"
+  ]
+ },
+ {
+  "id": "ES-25",
+  "group": "deleted",
+  "category": "ES",
+  "pages": [
+   146
+  ],
+  "comments": "",
+  "description": "Increase network resilience in case of cybersecurity attack",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "3",
+  "responsible": "St. Charles Parish Dept. of Technology",
+  "hazards": "Cybersecurity",
+  "status": "Deleted - Not a profiled hazard",
+  "title": "Cybersecurity",
+  "printed_pages": [
+   "4-38"
+  ],
+  "hazards_list": [],
+  "hazards_other": "Cybersecurity"
+ },
+ {
+  "id": "PI-6",
+  "group": "deleted",
+  "category": "PI",
+  "pages": [
+   147
+  ],
+  "comments": "Industry Aware Bulletin Published 2017, St. Charles Parish All Hazards Guide Published and mailed bi-annually",
+  "description": "Publish and distribute information on hazardous materials routes and fixed sites so that the public becomes more aware of both the risks and recommended protective actions. Include a chart on warning symbols and terms in the publication.",
+  "funding": "Local Funding; est. $10,000",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish DHSEP, Public Information Office",
+  "hazards": "Hazardous Materials",
+  "status": "Deleted - Not a profiled hazard",
+  "title": "Hazardous Materials Education",
+  "printed_pages": [
+   "4-39"
+  ],
+  "hazards_list": [],
+  "hazards_other": "Hazardous Materials"
+ },
+ {
+  "id": "S-6",
+  "group": "deleted",
+  "category": "S",
+  "pages": [
+   148
+  ],
+  "comments": "Implement Airline Culvert Enhancement and Replacement Project",
+  "description": "Complete design work and subsequently implement the Airline Culvert Enhancement and Replacement project. This project will provide enhanced drainage along US Highway 61 (Airline Highway) at Engineers Canal by installing new culverts under Highway 61.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Deleted - Action no longer need",
+  "title": "New Culverts Under HWY 61",
+  "printed_pages": [
+   "4-40"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-12",
+  "group": "deleted",
+  "category": "S",
+  "pages": [
+   148
+  ],
+  "comments": "",
+  "description": "Design and install the Des Allemands Pump Station Bar Screen Cleaner, Pump Station Cover and Deck in order to upgrade the functioning of the Des Allemands Pump Station located in Des Allemands.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Deleted - Added in error",
+  "title": "Des Allemands Pump Station",
+  "printed_pages": [
+   "4-40"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-21",
+  "group": "deleted",
+  "category": "S",
+  "pages": [
+   148
+  ],
+  "comments": "This action is no longer viable because the pretenses for the completion of the action were made under the guidance of the 2005 Montz Drainage Plan, which has since been superseded by the 2021 Montz Drainage Plan.",
+  "description": "Complete final design work and construct the remaining recommended drainage improvements from the 2005 Montz Drainage Plan. The outstanding recommendations consist of installing culverts under Evangeline Road at the ICG Railroad and grading the ICG Canal, CC Canal, Scott Canal and KCS Canal.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "High",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Deleted",
+  "title": "Montz Drainage",
+  "printed_pages": [
+   "4-40"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-26",
+  "group": "deleted",
+  "category": "S",
+  "pages": [
+   149
+  ],
+  "comments": "This action is no longer viable because the pretenses for the completion of the action were made under the guidance of the previous New Sarpy Drainage Plan, which has since been superseded by the 2021 New Sarpy Drainage Plan.",
+  "description": "Complete final design work and implement the New Sarpy Mid Canal and New Sarpy Midwest Canal Upgrades in order to increase efficiency and stabilization of the canal. This project will result in enhanced drainage flow for the East Bank community.",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Low",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Deleted",
+  "title": "New Sarpy Mid and Midwest Canal",
+  "printed_pages": [
+   "4-41"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ },
+ {
+  "id": "S-34",
+  "group": "deleted",
+  "category": "S",
+  "pages": [
+   149
+  ],
+  "comments": "This action is no longer viable because the pretenses for the completion of the action were made under the guidance of the previous Norco Drainage Plan, which has since been superseded by the 2021 Norco Drainage Plan.",
+  "description": "Install additional culverts under railroad tracks at Highway 61 to increase drainage in the Norco area",
+  "funding": "Parish Budget, Grant Funding",
+  "priority": "Medium",
+  "target": "N/A",
+  "goals": "1,2",
+  "responsible": "St. Charles Parish Public Works",
+  "hazards": "Flooding",
+  "status": "Deleted",
+  "title": "Norco Drainage Improvements",
+  "printed_pages": [
+   "4-41"
+  ],
+  "hazards_list": [
+   "Flooding"
+  ]
+ }
+]

@@ -216,6 +216,33 @@ and cost for active projects, and the July file has the lines October left out (
 project as one of: built, under construction, funded, application submitted, no record found.
 "No record found" is not "not built."
 
+**Federal money and federal permits on parish projects.** `$IDX federal` lists every row of the
+index CSVs (status, parish projects, both tracker files, the 2027 budget) whose own text names one
+of three things:
+- **`money`:** a federal program or agency: CDBG (DR, MIT, RCIP), LCDBG, HUD-LWI, HMGP, FEMA,
+  BRIC, EDA or RESTORE.
+- **`permit`:** a Corps decision: Corps, USACE, 404 or 408.
+- **`revenue-sharing`:** GOMESA.
+
+Add `--class money` to see one class. Each hit prints the matched text and its context. The
+command is a text match. A row without a marker has not been shown to be free of federal money.
+GOMESA is kept apart because whether spending it makes a project federal is not settled here.
+
+**The Hazard Mitigation Plan's drainage actions.** The 2025 HMP (Res. 6848, FEMA-approved to
+2030-09-09) lists actions S-39 to S-58, one per watershed of the 2021 East and West Bank plans.
+Each lists that watershed's projects and the funding sources the parish named (BRIC, HMGP,
+CDBG-MIT, CPRA surplus, GOMESA and others). Run
+`python3 ${CLAUDE_PLUGIN_ROOT}/skills/scp-comprehensive-plan/scripts/hmp.py actions --category S`
+and `show <id>`. Listing a project there makes it eligible for FEMA mitigation grants. It does not
+fund the project, and the plan says inclusion "does not commit the parish to implementation".
+Report it as "listed in the 2025 HMP, action S-nn", next to the ledger status.
+
+These are parish-run projects. For the federal levees, channels and coastal projects around them,
+and for the HMA and USAspending records by parish, use `bayou:federal-nexus` (`near`,
+`in-parish "St. Charles"`). Without bayou, search FEMA's OpenFEMA `HmaSubapplications` dataset for
+St. Charles and USAspending by place of performance, and say the statewide directory was not
+checked.
+
 ## Mode 3: `--add`, a new plan document
 
 Follow `references/adding-documents.md`. It needs MinerU, which downloads large models. Announce

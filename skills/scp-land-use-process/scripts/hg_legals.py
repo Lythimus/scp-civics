@@ -38,11 +38,13 @@ def fetch(args):
             url = URL.format(y=y, m=m, d=f"{d:%Y%m%d}")
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                data = urllib.request.urlopen(req, timeout=60).read()
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    data = r.read()
             except Exception:
                 continue
             if data[:4] == b"%PDF":
-                open(out, "wb").write(data)
+                with open(out, "wb") as f:
+                    f.write(data)
                 print(f"{name}  {len(data)/1e6:.1f} MB  {url}")
                 break
         else:
@@ -69,7 +71,8 @@ def ocr(args):
                                capture_output=True, text=True).stdout
             parts.append(f"=== PAGE {int(n)} [OCR; tesseract {args.dpi} dpi] ===\n{t}")
             os.remove(p)
-        open(txt, "w").write("\n".join(parts))
+        with open(txt, "w") as f:
+            f.write("\n".join(parts))
         print(f"{base}: {len(pngs)} pages")
 
 
@@ -77,7 +80,9 @@ def grep(args):
     rx = re.compile("|".join(args.patterns), re.I)
     for txt in sorted(glob.glob(os.path.join(args.dir, "ocr", "HGLegals_*.txt"))):
         page = "?"
-        for line in open(txt, errors="replace"):
+        with open(txt, errors="replace") as f:
+            lines = f.readlines()
+        for line in lines:
             m = re.match(r"=== PAGE (\d+)", line)
             if m:
                 page = m.group(1)

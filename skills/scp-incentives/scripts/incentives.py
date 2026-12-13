@@ -32,6 +32,9 @@ def cmd_idb(a):
     if a.dir:
         mr.check_output(a.dir)
     events = mr.legistar("/events", **{"$filter": f"EventBodyId eq {IDB_BODY}", "$orderby": "EventDate desc"})
+    if not events:
+        print("Legistar lists no IDB meetings. Check the body on the Legistar calendar before concluding none were held.")
+        return
     print(f"Legistar lists {len(events)} IDB meetings, the oldest on {events[-1]['EventDate'][:10]}. "
           "Earlier meetings aren't on Legistar.\n")
     for e in events:

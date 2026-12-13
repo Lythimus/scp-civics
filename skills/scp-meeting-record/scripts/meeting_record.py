@@ -303,7 +303,7 @@ def roster_people():
 
 
 def surname(name):
-    parts = re.sub(r",?\s+(Jr\.?|Sr\.?|II|III|IV)$", "", re.sub(r"\(.*?\)", "", name)).split()
+    parts = re.sub(r",?\s+(Jr\.?|Sr\.?|II|III|IV)$", "", re.sub(r"\(.*?\)", "", name).strip()).split()
     return parts[-1].rstrip("'’") if parts else ""
 
 
@@ -316,12 +316,12 @@ def cmd_transcribe(a):
     if platform.system() == "Darwin" and platform.machine() == "arm64":
         cmd = ["uv", "run", "-q", "--no-project", "--python", "3.12", "--with", "mlx-whisper", "mlx_whisper", a.audio,
                "--model", a.model, "--language", "en", "--output-format", "all", "--output-dir", str(out_dir),
-               "--condition-on-previous-text", "False"]
+               "--condition-on-previous-text", "False"] + (["--word-timestamps", "True"] if a.words else [])
     else:
         model = a.model.rsplit("/", 1)[-1].replace("whisper-", "").replace("-mlx", "")
         cmd = ["uv", "run", "-q", "--no-project", "--python", "3.12", "--with", "openai-whisper", "whisper", a.audio,
                "--model", model, "--language", "en", "--output_format", "all", "--output_dir", str(out_dir),
-               "--condition_on_previous_text", "False"]
+               "--condition_on_previous_text", "False"] + (["--word_timestamps", "True"] if a.words else [])
     subprocess.run(cmd, check=True)
     stem = Path(a.audio).stem
     pairs = parse_vtt((out_dir / f"{stem}.vtt").read_text())
@@ -361,7 +361,7 @@ def sequence(item):
 def cmd_coverage(a):
     pairs = read_transcript(a.transcript)
     spoken = " ".join(line for _, line in pairs)
-    key, words = number_key(spoken), set(normalize(spoken).split())
+    key, words = number_key(normalize(spoken)), set(normalize(spoken).split())
     print(f"Transcript: {len(pairs)} lines, last at {clock(pairs[-1][0]) if pairs else '-'}")
     print("A low share means look in the recording. It doesn't establish the item was skipped.\n")
     print("| Agenda order | File | Title | Heard in transcript |\n|---|---|---|---|")
@@ -558,6 +558,7 @@ def main():
     s.set_defaults(fn=cmd_audio)
     s = sub.add_parser("transcribe"); s.add_argument("--audio", required=True); s.add_argument("--dir", required=True)
     s.add_argument("--model", default="mlx-community/whisper-large-v3-mlx")
+    s.add_argument("--words", action="store_true", help="word timestamps in the JSON, for bayou:meeting-clips")
     s.set_defaults(fn=cmd_transcribe)
     s = sub.add_parser("coverage"); s.add_argument("--event", required=True, type=int); s.add_argument("--transcript", required=True)
     s.set_defaults(fn=cmd_coverage)

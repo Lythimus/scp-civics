@@ -4,6 +4,7 @@
   roster [--md FILE]            industrial sites, LDEQ AI joined to EPA IDs (slow: ~2 minutes)
   find TERM [--neighbors]       every LDEQ AI matching a name, address or ID
   near LAT LON [--km N] [--all] LDEQ AIs by distance from a point
+  parish                        AIs held in a parish body's name, by kind (the parish as permit holder)
 
 Records show that a site is registered, not that it is operating or that it
 caused anything. Stdlib only.
@@ -57,6 +58,20 @@ PARISH_TOWNS = {
 ROAD_NOISE = {"E", "N", "S", "W", "EAST", "WEST", "LA", "LOUISIANA", "US", "U", "HWY", "HIGHWAY"}
 # Too common in LDEQ and EPA names to show that a record is in a company's own name.
 NAME_NOISE = {"THE", "INC", "LLC", "CORP", "SAINT", "CHARLES", "CHEMICAL", "PLANT"}
+# LDEQ files parish-held sites under "St Charles Parish ...", "St Charles Council ..." and, for the
+# two storm sewer permits, "<place> City of": the parish has no cities. Anchoring at the start keeps
+# out contractors' AIs that name the parish later ("... - St Charles Parish Railyard").
+PARISH_NAME = re.compile(r"^(st\.? charles (parish|council)\b|.*municipal storm sewer system)", re.I)
+# First match wins, so the separate bodies are tested before the kinds of work.
+PARISH_KINDS = [
+    ("separate body, not the Council", r"school|sheriff|hospital"),
+    ("wastewater", r"\bstp\b|waste ?water|sewage|sewerage|oxidation|sludge"),
+    ("drinking water", r"waterworks"),
+    ("storm sewer (MS4)", r"municipal storm sewer"),
+    ("drainage and levees", r"pump|outfall|levee|levve"),
+    ("debris and waste sites", r"debris|tire"),
+    ("other", r""),
+]
 
 
 def fetch(url, data=None, tries=3):
@@ -387,6 +402,26 @@ def cmd_find(args):
                     print_ai(ai)
 
 
+def parish_kind(name):
+    for kind, pattern in PARISH_KINDS:
+        if re.search(pattern, name, re.I):
+            return kind
+
+
+def cmd_parish(args):
+    ais = ldeq_ais()
+    hits = [a for a in ais if PARISH_NAME.search(a["name"].strip())]
+    print(f"{len(hits)} of {len(ais)} LDEQ AIs in St. Charles Parish are filed under a parish body's name. "
+          "An AI is a registration, not a permit: take each ID to LDEQ's permit status or ECHO for what "
+          "it holds now. Old and duplicate AIs are common, and a site held under another name is missed.")
+    for kind, _ in PARISH_KINDS:
+        rows = sorted((a for a in hits if parish_kind(a["name"]) == kind), key=lambda a: a["name"])
+        if rows:
+            print(f"\n## {kind} ({len(rows)})")
+            for ai in rows:
+                print_ai(ai, " | incident record" if "incident" in ai["name"].lower() else "")
+
+
 def distance_km(lat1, lon1, lat2, lon2):
     p1, p2 = math.radians(lat1), math.radians(lat2)
     dp, dl = p2 - p1, math.radians(lon2 - lon1)
@@ -423,9 +458,10 @@ def main():
     near.add_argument("lon", type=float)
     near.add_argument("--km", type=float, default=5)
     near.add_argument("--all", action="store_true", help="every AI type, which can include people's names")
+    sub.add_parser("parish")
     args = parser.parse_args()
     try:
-        {"roster": cmd_roster, "find": cmd_find, "near": cmd_near}[args.cmd](args)
+        {"roster": cmd_roster, "find": cmd_find, "near": cmd_near, "parish": cmd_parish}[args.cmd](args)
     except RuntimeError as exc:
         sys.exit(f"source unavailable: {exc}")
 

@@ -1,0 +1,14 @@
+{
+  "_about": "Shot presets for bayou:meeting-clips. Each preset is [x, y, width] in source pixels of the 1920x1080 recording; height follows at 16:9. Copy this file into a campaign's clip folder (beside the clip specs or up to three folders above them).",
+  "venues": {
+    "scp-chamber": {
+      "name": "St. Charles Parish Council Chambers, Courthouse, Hahnville (Council, P&Z, ZBA and other boards on SCP-TV)",
+      "camera": "One fixed wide camera at the back of the room. Public speakers stand at the centre podium with their backs to the camera; the dais runs across the upper middle; staff present from the front tables. At Council meetings the parish president sits at the left.",
+      "checked": "2026-12-03 P&Z recording",
+      "presets": {
+        "wide": [240, 150, 1440],
+        "podium": [382, 330, 996]
+      }
+    }
+  }
+}
