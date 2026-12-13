@@ -1,0 +1,4 @@
+# Left out of the claude.ai package (bayou's scripts/claude-ai/package.py). One glob per line, matched
+# against the whole path. The converted plans' page images are 102 MB of the plugin's 103 MB; the text
+# and indexes carry the content, and the full plugin keeps the images for checking a figure.
+skills/*/corpus/images/*

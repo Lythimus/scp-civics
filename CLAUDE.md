@@ -27,4 +27,5 @@ Every commit that changes what the plugin ships (skills, references, scripts, th
 - Source PDFs and downloaded attachments are not published. Local copies are reached through `$SCP_CIVICS_DATA`; handle it being unset. The drainage corpus in `corpus/` is read-only except through `--add`.
 - Date perishable facts ("as of 2026-11-02"), separate what is established from what is not, and cite the source.
 - Skills draft and research. They never send a request, file a comment or make a purchase.
+- Every skill needs a row in `surfaces.csv`, which decides how it ships to claude.ai (chat and Duet). After adding or changing a skill, run bayou's `scripts/claude-ai/classify.py --root . --update` and then `--lint`. A `claude-ai.md` beside a `SKILL.md` holds what differs on claude.ai; the packager puts it at the top of the packaged skill.
 - `references/status-ledger.md` is generated: edit `scripts/status_ledger_md.py` or `scripts/status_build.py`, then rebuild.

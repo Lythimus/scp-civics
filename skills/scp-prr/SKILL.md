@@ -81,6 +81,8 @@ Do not write in the plugin folder. If the working directory is the plugin itself
 
 Requester details come from the file named by `$SCP_CIVICS_PROFILE`. If that is unset or missing, ask, and offer to set up a private profile from `profile.example.md` outside this repository. Never copy those details into the plugin.
 
+A draft made on claude.ai has a `[REQUESTER: ...]` block in place of these details and a "NOT READY TO SEND" header. When the user brings one here, fill the block from the profile, put back the plain **DRAFT ONLY. NOT SENT.** header, and run the checklist below again.
+
 The draft holds:
 
 1. **Drafting notes** (deleted before sending): what was checked, what is unconfirmed, fees that apply, and that a request can alert the subject of the records.
