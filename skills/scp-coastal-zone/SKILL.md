@@ -1,6 +1,6 @@
 ---
 name: scp-coastal-zone
-description: St. Charles Parish, Louisiana's own coastal permitting under its Local Coastal Program and Code Chapter 26. Reads the Coastal Zone Advisory Committee's agendas into a permit list (P-number, SCP number, local or state concern, EXEMPT, NDSI or CUP), checks a site or project footprint against the state's coastal zone, Five Foot Contour and Fastlands maps for the "wholly" exemption test, lists mapped coastal use permits near a place, looks up one permit, and dates the comment, hearing, appeal and reconsideration clocks. Searches the converted Local Coastal Program document (goals, the 14 Environmental Management Units, administration) with PDF page. Use for any coastal use permit, CUP, joint permit application, exemption or "no direct and significant impact" question in the parish, to find whether a project is local or state concern, when to comment or appeal, or what the program says about a place.
+description: St. Charles Parish, Louisiana's own coastal permitting under its Local Coastal Program and Code Chapter 26. Reads the Coastal Zone Advisory Committee's agendas into a permit list (P-number, SCP number, local or state concern, EXEMPT, NDSI or CUP), checks a site or project footprint against the state's coastal zone, Five Foot Contour and Fastlands maps for the "wholly" exemption test, lists mapped coastal use permits near a place, looks up one permit, and dates the comment, hearing, appeal and reconsideration clocks. Searches the converted Local Coastal Program document (goals, the 14 Environmental Management Units, administration) and the 2025 SHIELD coastal restoration plan, with PDF page. Use for any coastal use permit, CUP, joint permit application, exemption or "no direct and significant impact" question in the parish, to find whether a project is local or state concern, when to comment or appeal, or what the program says about a place.
 argument-hint: "<permit number, applicant, address or lat,lon, or a question about the program>"
 allowed-tools: Bash, Read, Grep, Glob, Skill, AskUserQuestion, WebFetch
 ---
@@ -16,7 +16,7 @@ python3 "$CZ/scripts/coastal.py" site "<address>" | --point LAT,LON | --geojson 
 python3 "$CZ/scripts/coastal.py" near "<address>" | --point LAT,LON [--radius 1000] [--since 2020]
 python3 "$CZ/scripts/coastal.py" permit P20250727
 python3 "$CZ/scripts/coastal.py" clock --notice YYYY-MM-DD [--decision YYYY-MM-DD] [--activity YYYY-MM-DD]
-LCP="$CZ/corpus"   # st-charles-local-coastal-program.md, images/, STATUS.md
+LCP="$CZ/corpus"   # st-charles-local-coastal-program.md, scp-shield-plan-2025.md, images/, STATUS.md
 ```
 
 How the program works is in `references/program.md`: who decides, local versus state concern, exemptions, the process and its clocks, appeals and court review, and enforcement. Read it before answering a process question.
@@ -87,7 +87,41 @@ The 14 units are:
   13. Couba Island Wetland
   14. Davis Management Unit
 
+The program numbers the three lakes as units 15 (Lake Pontchartrain), 16 (Lake Cataouatche) and 17 (Lake Salvador), as placeholders with no goals of their own (PDF p. 125, printed 6-1), so maps that show 17 units, such as SHIELD's Figure 19, agree with it.
+
 No GIS layer holds them. To place a site in a unit, open the chapter 6 map image itself (`$LCP/images/`) and read it against `site` output. Call the result a visual reading. The figure descriptions in the corpus are machine-generated. A first pass got most placements wrong, and a second model then checked every description against its image. Still, don't rely on what a description says about where something lies or which colour means what. Each description's label says how it was checked.
+
+## The 2025 SHIELD plan (corpus)
+
+`$LCP/scp-shield-plan-2025.md` is the parish's coastal restoration plan, "Stabilizing Habitats through Infrastructure, Ecology, and Land Defense", converted page by page from its text layer. It is a separate document from the Local Coastal Program, with its own page numbers: always say which document a page is from ("SHIELD p. 54", "LCP p. 191"). `coastal.py` does not search either document. Search SHIELD alone with:
+
+```bash
+rg -n -i "<term>" "$LCP/scp-shield-plan-2025.md"
+```
+
+**What it is (as of 2026-12-13).** A plan prepared for the Department of Planning and Zoning by Royal Engineers & Consultants, LLC (consultant agreement by Ord. 24-6-13, 2024-06-21). Seven priority projects were shown to the public on 2025-02-04, and the draft went to the Planning and Zoning Commission, acting for the Coastal Zone Advisory Committee, on 2025-07-10. The final plan of 2025-08-18 added the marsh fires concept. The committee adopted it as its strategic plan for coastal restoration (CZAC Res. 2025-1-RES, 2025-11-21), and the Council passed Res. 6892 "in support of" that resolution (Legistar 2026-0067, 2026-03-02, 9-0). The corpus copy is the 84-page final print PDF attached to that Legistar matter. The signed copy attached there is a 78-page scan; whether its plan pages are identical to the print file is **not established**.
+
+**Where things are** (PDF pages; printed page numbers differ and are given in each `## Page` heading):
+
+| Part | PDF pp. |
+|---|---|
+| President's message, Council, contents, lists of figures and tables, acronyms | 3-7 |
+| Ch. 1 parish characterization: history, land use (Figs 2-3), infrastructure, basins, vegetation, Couba Island erosion, 50-year future without action | 9-21 |
+| Ch. 2 strategic vision | 23-24 |
+| Ch. 3 existing projects (Table 1 shoreline protection, Table 2 marsh creation, Figs 10-11); CPRA Master Plan and FY2026 Annual Plan projects in the parish; local plans | 25-33 |
+| Ch. 4 funding sources: CWPPRA, GOMESA, NRDA, RESTORE (Fig 14), NFWF, state sources, others | 35-41 |
+| Ch. 5 how the priority projects were chosen; the 2025-02-04 public meeting | 43-46 |
+| Ch. 6 Table 3 (every project and program); Tables 4-5 (priority projects, funding sources); consistency with the Local Coastal Program's EMU objectives (Fig 19, Table 6, p. 54); regulatory considerations | 47-55 |
+| Ch. 6 Davis Pond and Lac des Allemands reintroduction; programmatic concepts (education and access, invasive species, planting, marsh fires, abandoned vessels, mitigation, land conservation) | 56-59 |
+| References | 61-65 |
+| App. A fact sheets, two pages each, with map, EMU, need, design and cost table: Lake Salvador 68, Couba Island 70, Bayou Couba 72, Tank Pond 74, Bayou des Allemands rock jetty 76, Lake Salvador interior hydrologic restoration 78, LaBranche marsh creation 80 | 67-81 |
+
+**Using it.**
+- *Is a project planned, funded or permitted?* A project listed in SHIELD states what the parish intends to pursue, and the fact-sheet cost tables are planning-level estimates (E&D, construction, total). A listing is not funding, a permit or a construction contract. The plan itself reports only two allocations, both from CPRA's Fiscal Year 2026 Annual Plan: $4 million of GOMESA money for engineering and design of Lake Salvador Shoreline Protection (pp. 51, 69), and $3 million for resuming the Davis Pond modification study (p. 56). Report each as "the plan says", with page. Whether any other priority project has funding, a permit application or a construction date is not established by the plan. Check `czac` and `near` for a coastal use permit and `scp-civics:scp-decisions` for Council action.
+- *What does the parish want done at a place?* Search the fact sheets and Tables 4-6. Each fact sheet names its EMU in the program's numbering. The plan's maps show where the work would go; describe a placement from them as a visual reading.
+- *Does a project fit the Local Coastal Program?* Table 6 (p. 54) quotes, for each priority project, the LCP objectives it supports. Read the LCP's own chapter 6 objectives before quoting Table 6: it cites an "Objective 9" for EMU-13 and EMU-14 that those units' lists in the LCP do not have, and it paraphrases two EMU-12 objectives (see `$LCP/STATUS.md`).
+- *State plans.* SHIELD says it aligns with CPRA's 2023 Coastal Master Plan and lists two Master Plan projects in the parish (p. 32). For the Master Plan itself use `bayou:cpra-master-plan` if installed. Without bayou, read CPRA's published 2023 Coastal Master Plan and its project fact sheets (coastal.la.gov), and say which document and page each fact came from.
+- **Established:** what the plan says, with SHIELD page, and the adoption steps above, from Legistar 2026-0067. **Not established:** that a listed project is funded, permitted, scheduled or built; that the signed copy matches the print file; anything a source quirk in `$LCP/STATUS.md` leaves open (for example, Table 4 says about 7 miles of Lake Salvador shoreline and the fact sheet says 5.5 miles).
 
 ## Steps
 
