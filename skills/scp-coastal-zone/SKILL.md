@@ -36,6 +36,8 @@ How the program works is in `references/program.md`: who decides, local versus s
   - USGS ground elevation, for context only
 
   The statute's exemption needs the activity to be *wholly* on high land or in a fastland (R.S. 49:214.34(A)). A point can't show that, so ask for the footprint as GeoJSON: lon, lat in WGS84, including access, staging and borrow areas. The footprint test samples vertices plus an interior grid. The output never says more than "an exemption may apply; OCM decides".
+
+  A fastland's name is usually a place, but it can name the applicant or developer. A fastland mapped in 2025 near. To find where a carbon-storage test well is, use `bayou:la-class-vi` (Step 6). Without bayou, check the state's Class V table by hand at dce.louisiana.gov, "Class VI Permits and Applications".
 - **`near`** lists mapped permits from OCM's point, polygon and line layers. State and parish permits share the P-number series. The line layer's company and status stop in 2023.
 - **`permit`** gives:
   - the permit's mapped location and acres
