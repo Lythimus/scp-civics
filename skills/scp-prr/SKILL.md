@@ -1,6 +1,6 @@
 ---
 name: scp-prr
-description: Get records from a St. Charles Parish, Louisiana public body, and follow up after sending. Takes a plain description of the information wanted, works out which custodian holds it (parish government and council, Industrial Development Board, Sheriff's Office, Clerk of Court, School Board, Assessor, Port of South Louisiana, levee districts and other separate bodies), asks the questions that decide scope and speed, drafts the public records request, and can fill the parish JustFOIA form up to but not including Submit. After sending (--after), it keeps a request log, computes the statutory dates, reads an acknowledgment, estimate, fee letter, denial or redaction against the current statute, indexes a production against the numbered items, drafts a follow-up, and states the R.S. 44:35 enforcement route. Use when the user wants documents, emails or data from a St. Charles Parish body, or when a custodian has replied, produced records, denied, charged or gone silent.
+description: "Use when the user wants records from a St. Charles Parish body, or a custodian has replied, produced, denied, charged or gone silent: picks the custodian, drafts the request, fills JustFOIA up to Submit, tracks deadlines."
 argument-hint: "<what you want to find out or obtain> | --after <request, reply or production folder>"
 allowed-tools: Bash, Read, Write, Edit, Grep, Glob, WebSearch, WebFetch, Skill, AskUserQuestion
 ---

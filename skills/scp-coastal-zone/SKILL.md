@@ -1,6 +1,6 @@
 ---
 name: scp-coastal-zone
-description: St. Charles Parish, Louisiana's own coastal permitting under its Local Coastal Program and Code Chapter 26. Reads the Coastal Zone Advisory Committee's agendas into a permit list (P-number, SCP number, local or state concern, EXEMPT, NDSI or CUP), checks a site or project footprint against the state's coastal zone, Five Foot Contour and Fastlands maps for the "wholly" exemption test, lists mapped coastal use permits near a place, looks up one permit, and dates the comment, hearing, appeal and reconsideration clocks. Searches the converted Local Coastal Program document (goals, the 14 Environmental Management Units, administration) and the 2025 SHIELD coastal restoration plan, with PDF page. Use for any coastal use permit, CUP, joint permit application, exemption or "no direct and significant impact" question in the parish, to find whether a project is local or state concern, when to comment or appeal, or what the program says about a place.
+description: "Use for any coastal use permit, CUP, exemption or 'no direct and significant impact' question in St. Charles Parish: CZAC agendas, local or state concern, coastal zone and fastlands tests, comment and appeal clocks."
 argument-hint: "<permit number, applicant, address or lat,lon, or a question about the program>"
 allowed-tools: Bash, Read, Grep, Glob, Skill, AskUserQuestion, WebFetch
 ---

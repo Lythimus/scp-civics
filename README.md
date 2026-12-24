@@ -78,6 +78,8 @@ python3 skills/scp-ordinances/scripts/code_search.py build "<pdf>"
 
 To keep your requester details out of the repository, copy `skills/scp-prr/profile.example.md` elsewhere and set `SCP_CIVICS_PROFILE` to the copy.
 
+One key is optional: a free [Census API key](https://api.census.gov/data/key_signup.html) makes `scp-communities` use api.census.gov. Set `CENSUS_API_KEY` in the environment, or store it with `printf '%s\n' '<key>' | python3 scripts/bayou_creds.py set CENSUS_API_KEY` (the OS keyring where one is set up, otherwise bayou's credentials file in the Claude config folder). Without it the skill uses a keyless endpoint.
+
 ## Contributing
 
 See [CLAUDE.md](CLAUDE.md). This repository is public, so nothing specific to a person's own case belongs in it. Run `scripts/check-public.sh` before committing.

@@ -1,6 +1,6 @@
 ---
 name: scp-comprehensive-plan
-description: Look up what the St. Charles Parish, Louisiana 2030 Comprehensive Plan (2011) and its 2022 Update say about a place, parcel, Future Land Use category or topic, with PDF page. Reads the designation and zoning at an address from the parish GIS layer, with rezonings since 2022, and keeps the map apart from the plan's goals. Use when a rezoning or map change is tested against the plan (App. A Sec. XV.D.1 and XV.E.1) or someone cites it. Also holds the 2025 Hazard Mitigation Plan (Res. 6848, FEMA-approved to 2030-09-09) with hazard ratings, repetitive-loss counts, 138 mitigation actions and the annual review it promises, and parts of the 2026 All Hazards Emergency Operations Plan (Basic Plan, warning, evacuation, shelter, hazardous materials, nuclear and hurricane annexes) with industry's notification obligations, emergency classification levels, who orders an evacuation, sirens and test times, pick-up points, reception centers, industrial planning zones, levee heights and the hurricane timeline.
+description: "Use when a St. Charles Parish rezoning is tested against the 2030 Comprehensive Plan or Future Land Use Map, or for the parish Hazard Mitigation Plan and Emergency Operations Plan (evacuation, sirens, hazmat)."
 argument-hint: <place, parcel (address or lat,lon), land-use category, topic, or hazard>
 allowed-tools: Bash, Read, Grep, Glob, Skill, AskUserQuestion, WebSearch, WebFetch
 ---

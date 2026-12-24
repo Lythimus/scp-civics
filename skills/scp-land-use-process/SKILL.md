@@ -1,6 +1,6 @@
 ---
 name: scp-land-use-process
-description: St. Charles Parish, Louisiana land-use procedure and where its records live. Covers rezoning and Future Land Use Map amendments, preliminary plats and subdivision waivers, notice rules and how to check them, the Herald Guide legal notices (image-only, OCR script included) and the Herald Guide as an outreach channel (letters, calendar, ad deadlines and file specs), Legistar quirks (Planning & Zoning packets, and meetings its API doesn't list), the Industrial Development Board (PILOTs, bonds), and parish custodians, phone numbers and record fees. Use for any St. Charles Parish rezoning, plat, variance, permit, comprehensive plan, PILOT or public-notice question, whatever the project.
+description: "Use for how St. Charles Parish land use works and where records live: rezoning, FLUM amendments, plats, notice rules, Herald Guide legal notices, Legistar quirks, IDB, and custodians and fees."
 argument-hint: <case number, applicant, address, or question about a St. Charles Parish land-use step>
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill
 ---

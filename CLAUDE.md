@@ -24,6 +24,7 @@ Every commit that changes what the plugin ships (skills, references, scripts, th
 - Skills live in `skills/<name>/SKILL.md`, with helpers in `scripts/` and `references/`. Refer to helpers through `${CLAUDE_PLUGIN_ROOT}/skills/<name>/...`.
 - Refer to sibling skills as `scp-civics:<name>`.
 - `bayou:` skills are optional. Any skill that names one must also say what to do without bayou.
+- Keys come from `scripts/bayou_creds.py` (environment, OS keyring, then bayou's credentials file), a copy of bayou's that must stay identical; change it in bayou and copy it here. The only one used so far is `CENSUS_API_KEY` (`scp-communities`). Python imports it inside `try/except ImportError` as `communities.py` does; a SKILL.md fetches a key inside the command that uses it with `$(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/bayou_creds.py" get NAME)` and never has Claude `Read` the credentials file. A new name also needs an entry in bayou's `bayou-credentials.example.md`, and the skill must work without it.
 - Source PDFs and downloaded attachments are not published. Local copies are reached through `$SCP_CIVICS_DATA`; handle it being unset. The drainage corpus in `corpus/` is read-only except through `--add`.
 - Date perishable facts ("as of 2026-11-02"), separate what is established from what is not, and cite the source.
 - Skills draft and research. They never send a request, file a comment or make a purchase.

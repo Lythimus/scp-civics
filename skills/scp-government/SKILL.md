@@ -1,6 +1,6 @@
 ---
 name: scp-government
-description: How St. Charles Parish, Louisiana government is organized and how a resident takes part. Who decides what under the Home Rule Charter (Council, Parish President, departments, committees, appointed boards) and which offices and districts the Council doesn't control (School Board, Sheriff, Assessor, Clerk, DA, Coroner, levee districts, Port of South Louisiana); how an ordinance moves from introduction to veto; Council, Commission and board speaking rules, including the written request a week ahead to address the Council; getting an item on an agenda; board appointments; initiative, Charter amendment and recall petitions; which council district, school board district, precinct and polling place an address is in; an Open Meetings Law timing check for one meeting; and an index of the plans the parish has adopted (Hazard Mitigation, parks, corridor, bicycle, SHIELD, floodplain), with each adopting ordinance or resolution. Also the plugin's front door, which routes a plain question to the right skill. For one land-use case, records requests, budgets or votes, it hands off to that skill.
+description: "Front door for St. Charles Parish government questions: who decides what, how to speak at or get an item on a meeting, petitions, a resident's districts, and Open Meetings timing. Routes to the other scp skills."
 argument-hint: "<question about parish government, an address, a body, or a meeting>"
 allowed-tools: Bash, Read, Grep, Glob, Skill, WebFetch
 ---

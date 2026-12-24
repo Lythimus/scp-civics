@@ -1,6 +1,6 @@
 ---
 name: scp-decisions
-description: How the St. Charles Parish, Louisiana Parish Council has actually decided, across meetings. Lists every rezoning ordinance since 1999, or every matter on a topic, with the Planning & Zoning staff and Commission recommendations, the Council result read from the matter's history (not its status label), the vote count and who voted no or was absent. Also one member's rezoning votes, one matter's full history with movers and roll calls, and the past rezonings closest to a pending one. Use for precedent before a hearing ("the last M-2 rezonings and how each member voted"), how often the Council overrides a Commission denial, how a member votes on industrial rezonings, or what happened to a matter whose Legistar status looks wrong.
+description: "Use for how the St. Charles Parish Council has decided: past rezonings and votes since 1999, a member's voting record, a matter's full history, Commission overrides, and precedent for a pending case."
 argument-hint: "<district, place, topic, member or matter file number>"
 allowed-tools: Bash, Read, Write, Grep, Glob, Skill
 ---

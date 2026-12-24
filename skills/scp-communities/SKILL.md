@@ -1,6 +1,6 @@
 ---
 name: scp-communities
-description: Who lives next to what in St. Charles Parish, Louisiana. A profile of each of the parish's 14 communities (Norco, St. Rose, Killona, Hahnville, Luling, Taft and the rest) with council districts, levee district, exact 2020 census counts by race and ethnicity, ACS estimates with margins of error (poverty, age, vehicles, limited English, income), the population in industrial Future Land Use categories and within a set distance of LDEQ-registered sites, and nearby schools and nursing homes. Also compares all 14 side by side, gives tract and block group figures for an address, and shows where enacted rezonings to industrial districts have landed by community and council district since 1999. Use for environmental-justice comparisons, describing a fenceline community, or asking whether industrial land use and rezonings fall unevenly across the parish. Public places and bodies only, never a household.
+description: "Use to describe a St. Charles Parish fenceline community or compare its 14 communities: census and ACS demographics, people near industrial land and LDEQ sites, and where industrial rezonings have landed."
 argument-hint: "<community name, address, or a distribution question>"
 allowed-tools: Bash, Read, Grep, Glob, Skill
 ---

@@ -95,6 +95,41 @@ Search in this order. Each is a place where a plan project leaves a dated trace.
 A permit application for a pump station or canal widening is evidence the project reached design,
 and its drawings give the built size.
 
+## Secondary sources: to verify, not to enter in the ledger
+
+A civic association's Ormond deck (presented 2026-11-17) reports work newer than the ledger's
+2026-10-13 council date. It is the presenter's account, so each item below is a lead. Check it
+against Legistar, the tracker or a completion certificate before changing a row in
+`status_build.py`.
+
+- Dunleith Canal debottleneck, widened about 45% upstream of the Destrehan No. 2 crossing, "completed
+  2024." The ledger has Ormond 1-2 (Dunleith Canal sheet piles) only as Funded. The council project
+  "Hydraulic Bottleneck Near Destrehan P.S. No. 2" (P190507, substantially complete 2024-04-03) is
+  the probable match. Read its scope exhibit before tying it to row 1-2.
+- Destrehan No. 2 intake: sump expansion, sheet-pile perimeter and new bar-screen bay in 2024; the
+  three 48" pumps overhauled in 2025. The ledger already has the 2024 completion (P190507, P181101).
+  The pump overhaul has no row.
+- Dunleith Canal land bridge at Linwood Drive removed March 2019.
+- Two arched culverts (about 72" round equivalent) added at the Plantation Road nursing-home
+  entrance in 2021; the deck says flow capacity rose by 36-40%.
+- Flow meters at Destrehan No. 1, planned for No. 2; staff gages added in 2025; level transmitters
+  ongoing.
+- Flooding on Ducayet Drive south of the CN Railroad on 2026-06-18 ("some homes flooded"), before the
+  CN jack-and-bore sites were finished. Earlier events the deck cites: 2020-05-14, 2020-07-05, and
+  6.5 inches in 5.5 hours on 2024-04-10.
+- CN jack-and-bore (P200801): Site 2 has two 54" pipes, Site 1 two 60" with a third planned, start
+  end of 2025, completion expected April 2027. The deck's full-flow estimate, by a retired
+  engineer and "not a guarantee," puts the existing crossings in that reach at about 533 cfs and the
+  new ones at about 872 cfs. That is a capacity of about 1,405 cfs, or 2.64 times the existing,
+  before downstream limits.
+- Ormond Oaks Channel (P210203): the deck says grant money, not enough for construction, has been
+  received. The July 2026 report has it On Hold and the October report omits it. Search Legistar and
+  the grants record before calling it funded.
+- Houmas Canal: cleaning of the two culverts from the Lake 1 weir (over 60% silted, per the deck)
+  matches the 2027 proposed budget line "Cross Canal (Cleaning from Houmas to Ormond Weir in Lake 1)."
+  A budget line for articulated block mat lining of the Houmas Canal is described as new; the
+  `budget_2027_proposed.csv` has no matching row.
+
 ## Step 5: physical confirmation
 
 For a pump station, a canal widening or a new pond, dated imagery settles "built." Use

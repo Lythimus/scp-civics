@@ -1,6 +1,6 @@
 ---
 name: scp-watch
-description: Keep a standing search for a St. Charles Parish, Louisiana project, applicant, place or topic across the Herald Guide legal notices, Legistar's Parish Council matters and the Legistar meeting calendar for every parish body (Council and committees, Planning & Zoning Commission, Zoning Board of Adjustment, Industrial Development Board, Coastal Zone Advisory Committee, Economic Development, bid openings and the rest), and report only what is new since the last run. The calendar lists meetings weeks before their agendas are public, shows cancellation notes, and its posted agendas are searched for the terms. Use when the user wants to watch for a rezoning, plat, variance, coastal use permit, ordinance, hearing or meeting, asks what has appeared since they last checked, or asks what parish meetings are coming up.
+description: "Use to watch for a St. Charles Parish rezoning, plat, variance, CUP, ordinance or meeting, or to ask what is new or coming up: Herald Guide notices, Legistar matters and every parish body's meeting calendar."
 argument-hint: "<terms to watch, or the watch folder to rerun>"
 allowed-tools: Bash, Read, Write, Grep, Glob, Skill, AskUserQuestion
 ---

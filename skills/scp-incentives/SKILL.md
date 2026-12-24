@@ -1,6 +1,6 @@
 ---
 name: scp-incentives
-description: Trace a St. Charles Parish, Louisiana project's local tax incentives through the Industrial Development Board (IDB), Parish Council, State Bond Commission and ITEP, and name the taxing bodies affected. Covers PILOT leases, payments in lieu of taxes, "Lease Agreement and Agreement to Issue Bonds", acts of conveyance, conduit revenue bonds, IDB audits and minutes, Council consent under the IDB's articles, the resident-hiring policy, and Industrial Tax Exemption resolutions. Use when the user asks what incentives a St. Charles project has or is seeking, what an IDB resolution did, or who loses or gets tax revenue.
+description: "Use for a St. Charles Parish project's local tax incentives: IDB PILOT leases and bonds, Council consent, ITEP resolutions, and which taxing bodies lose or gain revenue."
 argument-hint: "<company, project, applicant LLC, site or IDB resolution number>"
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill
 ---

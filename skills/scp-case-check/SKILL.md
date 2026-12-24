@@ -1,6 +1,6 @@
 ---
 name: scp-case-check
-description: Audit one St. Charles Parish, Louisiana land-use case from its case or ordinance number. Covers the case's path through the Commission and Council, publication dates and notice day counts, the deadline calendar, whether a Future Land Use Map change has a Commission resolution, plat acreage against the drainage study, subdivision waivers, the record's gaps and what to ask staff. Use for a rezoning, preliminary plat, variance or council ordinance when the user wants to know where a case stands, whether its notice and procedure check out, or what is coming up. For how the process works in general, use scp-land-use-process.
+description: "Use to check where one St. Charles Parish rezoning, plat, variance or ordinance case stands from its number: path, notice dates, deadlines, FLUM resolution, drainage acreage, gaps and questions for staff."
 argument-hint: "<case or ordinance number, e.g. yyyy-nn-R, yyyy-nn-MAJ or a Legistar file number>"
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill, AskUserQuestion
 ---

@@ -29,6 +29,13 @@ import argparse, collections, importlib.util, json, math, os, re, sys, time
 import urllib.parse, urllib.request
 from pathlib import Path
 
+# Stored keys come from scripts/bayou_creds.py: environment, then the OS keyring, then the file.
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "scripts"))
+try:
+    import bayou_creds
+except ImportError:  # a copy of this skill folder alone carries no stored keys
+    bayou_creds = None
+
 sys.dont_write_bytecode = True  # the plugin folder may be a read-only snapshot
 SKILLS = Path(__file__).resolve().parents[2]
 UA = {"User-Agent": "scp-civics/0.1 (public records research)"}
@@ -152,23 +159,17 @@ LEVELS = {
               [("for", "block:*"), ("in", "state:{state}"), ("in", "county:{county}"), ("in", "tract:*")]),
 }
 CENSUS_API = "https://api.census.gov/data"
-CREDENTIALS = Path.home() / ".claude" / "bayou-credentials.md"
 _census = {"warned": False}
 
 
-def census_key(path=CREDENTIALS):
-    """CENSUS_API_KEY from the environment, else a "CENSUS_API_KEY: value" line in the bayou credentials
-    file if that plugin is set up. None means the keyless endpoint is used."""
+def census_key(path=None):
+    """CENSUS_API_KEY from the environment, the OS keyring or the bayou credentials file; path reads
+    that one file instead (tests). None means the keyless endpoint is used."""
     if os.environ.get("CENSUS_API_KEY", "").strip():
         return os.environ["CENSUS_API_KEY"].strip()
-    try:
-        for line in Path(path).read_text().splitlines():
-            m = re.match(r"\s*[-*]?\s*CENSUS_API_KEY\s*:\s*`?([0-9A-Za-z]{20,})`?\s*$", line)
-            if m:
-                return m.group(1)
-    except OSError:
-        pass
-    return None
+    if bayou_creds is None:
+        return None
+    return bayou_creds.file_values(path).get("CENSUS_API_KEY") if path else bayou_creds.get("CENSUS_API_KEY")
 
 
 def census_table(dataset, table, level):

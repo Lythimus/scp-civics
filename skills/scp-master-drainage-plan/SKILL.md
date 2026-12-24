@@ -1,6 +1,6 @@
 ---
 name: scp-master-drainage-plan
-description: Assess how a proposed project (subdivision, industrial site, data center, pipeline, road or fill) in St. Charles Parish, Louisiana would interact with the parish Master Drainage Plan — which watershed study covers the site, which planned canals, culverts, railroad crossings and pump stations it sits on or drains to, what the plan assumed about future development there, and what each planned improvement costs. Also traces whether plan projects have been funded or built, and documents how to add new plan PDFs to the local corpus. Use for any St. Charles Parish drainage, flooding, rezoning or permit question that should be checked against the plan.
+description: "Use to check a St. Charles Parish project, rezoning or permit against the Master Drainage Plan: covering watershed study, planned canals, culverts and pumps, assumed development, costs and funding."
 argument-hint: <project description + address, street, or lat,lon> | --history [<watershed or project>] | --add <new-plan.pdf>
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill, AskUserQuestion
 ---

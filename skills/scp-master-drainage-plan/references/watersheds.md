@@ -41,6 +41,41 @@ Always cite it with the basin name, and with the alternative where there is one.
 | 13 | Destrehan West | `destrehan-west-executive-summary` | |
 | 14 | Destrehan East | `destrehan-east-executive-summary` | Base program, Alternate 1 and Alternate 2, each with its own phase tables. |
 
+### Ormond: which neighborhoods are in which basin
+
+Residents' idea of "Ormond" is wider than the study's. From a civic association's November 2026
+slide deck (secondary source, not a parish document; hand-drawn basin overlay, so confirm any
+parcel with `mdp_index.py find` and the figures before relying on it):
+
+- The Ormond basin is about 1,339 acres: about 507 south of the CN Railroad and 832 north. All of
+  it is pumped (Destrehan No. 1 and No. 2).
+- It includes subdivisions east of the Ormond Estates that share those pumps: Ormond Oaks, Murray
+  Hill, La Bonne Terre, Red Church, River Oaks and Destrehan Heights.
+- **New Sarpy basin, not Ormond:** Acadian Trace, Ormond Center west of Ormond Blvd, the high
+  school, and homes fronting River Road west of Ormond Blvd to Schexnaydre Lane.
+- Ormond Center east of Ormond Blvd (the grocery, strip mall and bank) is pumped to the Ormond
+  Swamp. The I-310 East Bank Bridge Park and St. Paul subdivision gravity-drain to the swamp
+  through the Destrehan Plantation basin.
+- The swamp holds water until the Cross Bayou pump station (in the hurricane levee north of Airline
+  Hwy) pumps it to the LaBranche wetlands and Lake Pontchartrain.
+- The deck counts 10 crossings of the CN Railroad in the Ormond basin (numbered 1-10, 42" to 84"
+  pipes and one trestle) plus two outside it: A, Schexnaydre Lane (New Sarpy basin), and B, South
+  Destrehan Ave (Destrehan Plantation basin). The two outsiders still exchange some flow with Ormond.
+
+Pump capacities the deck quotes as "published" (the Ormond summary prints none; no parish source
+checked as of 2026-12-22):
+
+| Station | Capacity | Discharges to |
+|---|---|---|
+| Destrehan No. 1 | about 750 cfs | Airline Borrow Canal |
+| Destrehan No. 2 | about 950 cfs | Ormond Swamp via Cross Bayou |
+| Cross Bayou | 1,300 cfs | Destrehan Canal |
+
+The two Destrehan stations can discharge 1,700 cfs combined, more than Cross Bayou can pass, so the
+swamp's storage is what absorbs the difference (the deck's argument; no model is cited). The
+Schexnaydre station's 260 cfs, which the New Sarpy plan would raise to 300, is a separate figure
+printed in `new-sarpy-executive-summary` page 4.
+
 Volume 1 is not in the corpus. It is likely the plan-wide volume; confirm before saying so.
 
 ## West Bank watersheds

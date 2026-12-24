@@ -1,6 +1,6 @@
 ---
 name: scp-facilities
-description: St. Charles Parish, Louisiana industrial facilities and who to contact about an odor, flare, smoke, noise, spill or release. Holds a parish-wide roster joining LDEQ AI numbers to EPA registry IDs and RMP filings, finds what is registered near a point or at an address, routes a report by the hour and the situation (911, parish Emergency Operations Center, LDEQ, State Police, National Response Center), and drafts the report without sending it. Also lists the sites the parish itself holds permits for (wastewater, water, storm sewer, pumps, debris sites), and covers preparedness, meaning the parish emergency operations and hazard mitigation plans, sirens, shelter-in-place and evacuation instructions, the Waterford 3 zone's sections and reception centers, special-needs registration and the LEPC. Use for "what's that smell", "who do I call about the flare", "what plant is at this address", finding a parish facility's AI or EPA ID, or writing up a release.
+description: "Use for 'what's that smell', 'who do I call about the flare', what plant is at an address, or a St. Charles Parish facility's AI or EPA ID; routes and drafts a release report; parish emergency preparedness."
 argument-hint: "<what you saw or smelled, and where and when; or a company, address or ID>"
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill, AskUserQuestion
 ---

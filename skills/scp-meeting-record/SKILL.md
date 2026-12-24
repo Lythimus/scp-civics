@@ -1,6 +1,6 @@
 ---
 name: scp-meeting-record
-description: Build a checked record of what happened at a St. Charles Parish, Louisiana public meeting from its recording. Finds Parish Council, Planning & Zoning Commission, Zoning Board of Adjustment, Industrial Development Board and other parish board video, gets captions or a local Whisper transcript with timestamps, checks the recording against the agenda, flags garbled names against an officials roster, and checks quotes and votes against Legistar. Use for what was said at a parish meeting, who moved or voted, or whether a quote, minutes entry or "Enacted" status holds up. Also holds the roster of parish officials and appointed board members.
+description: "Use for what was said at a St. Charles Parish meeting, who moved or voted, or whether a quote, minutes entry or 'Enacted' status holds up: transcripts checked against the agenda and Legistar. Holds the officials roster."
 argument-hint: "<body and meeting date, a case or ordinance number, or a quote to check>"
 allowed-tools: Bash, Read, Write, Grep, Glob, WebFetch, Skill
 ---

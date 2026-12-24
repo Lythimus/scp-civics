@@ -1,6 +1,6 @@
 ---
 name: scp-budget
-description: Find and read St. Charles Parish, Louisiana government money records. Covers the annual Consolidated Operating and Capital Budget, proposed and adopted exhibits, hearing amendments, rollover and final amendments, the Roads and Bridges capital program, Public Works capital projects reports, Parish Council millage levies, sales tax history and audited financial statements; contracts and procurement (bid openings, contract and change-order matters, Public Bid Law and who approves for the parish, Sheriff and School Board); and the tax base (principal taxpayers, Tax Commission data, exempt industrial value, abatements and every taxing body's millage). Use when the user asks what the parish budgeted or spent on a project, fund or department, what is planned in a council district, what a millage is, who got a contract and whether it was bid, what change orders added, what industry pays or has exempted, how a budget gets adopted, or what an audit reported.
+description: "Use for St. Charles Parish money: budgets and amendments, capital programs, millages, sales tax, audits, contracts and bids, change orders, and the tax base (principal taxpayers, exempt industrial value)."
 argument-hint: "<project or project number, fund, department, council district, vendor, millage line, taxpayer or budget year>"
 allowed-tools: Bash, Read, Write, Grep, Glob, WebSearch, WebFetch, Skill
 ---

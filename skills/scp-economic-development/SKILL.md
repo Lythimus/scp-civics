@@ -1,6 +1,6 @@
 ---
 name: scp-economic-development
-description: What St. Charles Parish, Louisiana government pursues for economic development before a land-use case exists, and what it applied for, received, built or promised for a site or project. Covers the Department of Economic Development and Tourism and its yearly Council report, Economic Development Council minutes, grant applications (LED FastSites, EDA, Delta Regional Authority, Office of Community Development), cooperative endeavor agreements with the state and companies, state capital outlay lines in HB2 with line-item vetoes, Treasury allocations, federal grants and subawards, roads built toward a site, and economic development districts that can levy taxes or pledge tax increments. Use for what the parish did to prepare or market a site, what grants or state money it sought, or how its actions line up in time with what it said in public. Tax incentives go to scp-incentives.
+description: "Use for what St. Charles Parish did to prepare or market a site before a land-use case: economic development reports, grants, cooperative endeavors, capital outlay, roads, districts. Tax incentives: scp-incentives."
 argument-hint: "<site, project, road, company, grant program or district>"
 allowed-tools: Bash, Read, Write, Grep, Glob, Skill, WebSearch, WebFetch
 ---
